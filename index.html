@@ -59,6 +59,27 @@ footer .footer-legal .legal-toggle { color: rgba(255,255,255,.7); }
   .hero-btns .tg-reference-button, #contact .tg-reference-button { width: 100%; max-width: 358px; min-height: 80px; gap: 18px; }
 }
 </style>
+<style>
+/* Consistent vertical rhythm on the homepage */
+section.cases, section.about, section.services, section.reviews, section.cta-section {
+  padding-top: 52px;
+  padding-bottom: 52px;
+}
+.cases-top, .services-header, .reviews-top { margin-bottom: 36px; }
+@media (min-width: 769px) {
+  .hero-wrap { padding-bottom: 48px; }
+  .hero-stats { padding-bottom: 40px; }
+}
+@media (max-width: 768px) {
+  section.cases, section.about, section.services, section.reviews, section.cta-section {
+    padding-top: 34px;
+    padding-bottom: 34px;
+  }
+  .cases-top, .services-header, .reviews-top { margin-bottom: 26px; }
+  .hero-wrap { padding-bottom: 28px; }
+  .hero-stats { padding-bottom: 28px; }
+}
+</style>
 </head>
 <body>
 
