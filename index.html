@@ -81,14 +81,15 @@ section.cases, section.about, section.services, section.reviews, section.cta-sec
 }
 </style>
 <style>
-/* Desktop homepage: no navigation bar, keep key metrics in the first viewport. */
+/* Desktop homepage: a complete first screen with breathing room above the hero. */
 @media (min-width: 769px) {
   .nav, .mobile-nav { display: none !important; }
-  .hero { padding-top: 0; }
-  .hero-wrap { padding-top: 34px; }
+  .hero { padding-top: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+  .hero-wrap { width: 100%; flex: 1 0 auto; padding-top: 48px; }
+  .hero-stats { width: 100%; flex: 0 0 auto; }
 }
 @media (min-width: 1000px) and (max-height: 770px) {
-  .hero-wrap { padding-top: 26px; padding-bottom: 32px; }
+  .hero-wrap { padding-top: 36px; padding-bottom: 32px; }
   .hero-photo { height: clamp(360px, calc(100vh - 220px), 480px); }
   .hero-title { font-size: clamp(46px, 4.7vw, 65px); line-height: 1.07; margin-bottom: 17px; }
   .hero-sub { margin-bottom: 26px; }
