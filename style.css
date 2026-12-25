@@ -394,3 +394,7 @@ footer{background:var(--text);padding:28px 48px}
   #services .acc-name{font-size:16px;font-weight:700;line-height:1.4;letter-spacing:-.15px}
   #services .service-details{padding:15px 18px 22px}
 }
+
+/* Text-only service headers */
+#services .service-details{padding:14px 24px 24px}
+@media(max-width:768px){#services .service-details{padding:15px 18px 22px}}
