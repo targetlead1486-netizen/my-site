@@ -74,7 +74,7 @@ button{font-family:inherit}
 .hero-photo{width:100%;height:520px;object-fit:cover;object-position:top center;border-radius:20px;position:relative;z-index:1}
 
 /* stats bar */
-.hero-stats{border-top:1px solid var(--border);max-width:1320px;margin:0 auto;padding:32px 48px 64px;display:flex;align-items:stretch;gap:0}
+.hero-stats{border-top:1px solid var(--border);max-width:1320px;margin:0 auto;padding:32px 48px 48px;display:flex;align-items:stretch;gap:0}
 .hs-item{flex:1;padding:0 32px}
 .hs-item:first-child{padding-left:0}
 .hs-item:last-child{padding-right:0}
@@ -83,7 +83,7 @@ button{font-family:inherit}
 .hs-l{font-size:14px;color:var(--text-muted);font-weight:500;line-height:1.4}
 
 /* ─── ABOUT ─────────────────────────────────────────── */
-.about{padding:110px 48px;background:var(--bg-light)}
+.about{padding:72px 48px;background:var(--bg-light)}
 .about-inner{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:420px 1fr;gap:88px;align-items:center}
 .about-photo-wrap{position:relative}
 .about-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-radius:var(--radius-lg)}
@@ -96,7 +96,7 @@ button{font-family:inherit}
 .tg-link:hover{gap:14px;border-color:var(--text)}
 
 /* ─── SERVICES ACCORDION ────────────────────────────── */
-.services{padding:110px 48px;background:#fff}
+.services{padding:72px 48px;background:#fff}
 .services-inner{max-width:960px;margin:0 auto}
 .services-header{text-align:center;margin-bottom:52px}
 
@@ -133,7 +133,7 @@ button{font-family:inherit}
 .acc-list li::before{content:'';width:5px;height:5px;background:var(--accent);border-radius:50%;margin-top:7px;flex-shrink:0}
 
 /* ─── CASES ─────────────────────────────────────────── */
-.cases{padding:110px 48px;background:var(--bg-light)}
+.cases{padding:72px 48px;background:var(--bg-light)}
 .cases-inner{max-width:1320px;margin:0 auto}
 .cases-top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:48px}
 .cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -151,7 +151,7 @@ button{font-family:inherit}
 .case-card:hover .case-read{gap:10px}
 
 /* ─── REVIEWS ───────────────────────────────────────── */
-.reviews{padding:110px 48px;background:#fff}
+.reviews{padding:72px 48px;background:#fff}
 .reviews-inner{max-width:1320px;margin:0 auto}
 .reviews-top{text-align:center;margin-bottom:56px}
 .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -166,7 +166,7 @@ button{font-family:inherit}
 .review-role{font-size:12px;color:var(--text-muted);margin-top:1px}
 
 /* ─── CTA ───────────────────────────────────────────── */
-.cta-section{padding:110px 48px;background:var(--bg-light)}
+.cta-section{padding:72px 48px;background:var(--bg-light)}
 .cta-card{max-width:1320px;margin:0 auto;background:#141414;border-radius:28px;padding:88px 80px;text-align:center;position:relative;overflow:hidden}
 .cta-card::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:700px;height:380px;background:radial-gradient(ellipse at center,rgba(226,208,66,.16) 0%,transparent 68%);pointer-events:none}
 .cta-inner{position:relative;z-index:1;max-width:600px;margin:0 auto}
@@ -264,28 +264,28 @@ footer{background:var(--text);padding:28px 48px}
   .hero-title{font-size:clamp(34px,8vw,52px);letter-spacing:-1.5px}
   .hero-btns{flex-direction:column}
   .hero-btns .btn{width:100%;justify-content:center}
-  .hero-stats{flex-direction:column;gap:20px;padding:24px 20px 48px}
+  .hero-stats{flex-direction:column;gap:20px;padding:24px 20px 36px}
   .hs-item{padding:0}
   .hs-div{width:100%;height:1px;align-self:auto}
 
-  .about{padding:72px 20px}
+  .about{padding:46px 20px}
   .about-inner{grid-template-columns:1fr;gap:40px}
   .about-photo-wrap{max-width:300px}
   .about-badge{right:-8px;bottom:-8px}
 
-  .services{padding:72px 20px}
+  .services{padding:46px 20px}
   .acc-header{padding:16px 20px}
   .acc-list{grid-template-columns:1fr;padding:4px 20px 22px 78px}
   .acc-name{font-size:15px}
 
-  .cases{padding:72px 20px}
+  .cases{padding:46px 20px}
   .cases-grid{grid-template-columns:1fr}
   .cases-top{flex-direction:column;align-items:flex-start}
 
-  .reviews{padding:72px 20px}
+  .reviews{padding:46px 20px}
   .reviews-grid{grid-template-columns:1fr}
 
-  .cta-section{padding:40px 20px 72px}
+  .cta-section{padding:36px 20px 46px}
   .cta-card{padding:52px 28px;border-radius:20px}
 
   footer{padding:24px 20px}
