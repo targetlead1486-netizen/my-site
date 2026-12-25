@@ -96,6 +96,36 @@ section.cases, section.about, section.services, section.reviews, section.cta-sec
   .hero-stats { padding-top: 24px; padding-bottom: 28px; }
 }
 </style>
+<style>
+/* Individual service cards; existing accordion behavior is preserved. */
+#services .services-inner { max-width: 1224px; }
+#services .services-header { text-align: left; }
+#services .accordion {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px; align-items: start; border: 0; border-radius: 0;
+  background: transparent; box-shadow: none; overflow: visible;
+}
+#services .acc-item {
+  min-width: 0; border: 1px solid var(--border); border-radius: 20px;
+  background: #fff; overflow: hidden; transition: border-color .2s ease;
+}
+#services .acc-item:hover, #services .acc-item.open { border-color: var(--accent); }
+#services .acc-header {
+  min-height: 112px; padding: 24px 28px; gap: 20px;
+}
+#services .acc-header:hover { background: var(--accent-soft); }
+#services .acc-item.open > .acc-header { background: var(--bg-light); }
+#services .acc-header:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
+#services .acc-name { font-size: clamp(18px, 1.65vw, 23px); font-weight: 800; line-height: 1.35; letter-spacing: -.4px; }
+#services .service-details { padding: 20px 28px 28px; }
+@media (max-width: 768px) {
+  #services .accordion { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  #services .acc-item { border-radius: 16px; }
+  #services .acc-header { min-height: 76px; padding: 18px 20px; gap: 13px; }
+  #services .acc-name { font-size: 17px; line-height: 1.4; letter-spacing: -.2px; }
+  #services .service-details { padding: 16px 20px 22px; }
+}
+</style>
 </head>
 <body>
 
@@ -278,7 +308,6 @@ section.cases, section.about, section.services, section.reviews, section.cta-sec
 <section class="services" id="services">
   <div class="services-inner">
     <div class="services-header">
-      <span class="eyebrow fade-up">Что я делаю</span>
       <h2 class="section-title fade-up delay-1">Услуги</h2>
     </div>
     <div class="accordion fade-up delay-2">
