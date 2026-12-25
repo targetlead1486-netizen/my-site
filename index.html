@@ -80,6 +80,21 @@ section.cases, section.about, section.services, section.reviews, section.cta-sec
   .hero-stats { padding-bottom: 28px; }
 }
 </style>
+<style>
+/* Desktop homepage: no navigation bar, keep key metrics in the first viewport. */
+@media (min-width: 769px) {
+  .nav, .mobile-nav { display: none !important; }
+  .hero { padding-top: 0; }
+  .hero-wrap { padding-top: 34px; }
+}
+@media (min-width: 1000px) and (max-height: 770px) {
+  .hero-wrap { padding-top: 26px; padding-bottom: 32px; }
+  .hero-photo { height: clamp(360px, calc(100vh - 220px), 480px); }
+  .hero-title { font-size: clamp(46px, 4.7vw, 65px); line-height: 1.07; margin-bottom: 17px; }
+  .hero-sub { margin-bottom: 26px; }
+  .hero-stats { padding-top: 24px; padding-bottom: 28px; }
+}
+</style>
 </head>
 <body>
 
