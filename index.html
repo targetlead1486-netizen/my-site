@@ -18,6 +18,21 @@
     }
   </style>
 <style>@media (min-width:769px){.service-mobile-break{display:none}}</style>
+<style>
+/* Contact section: focused invitation and portrait */
+#contact .cta-card { padding: 64px 32px; }
+#contact .cta-card::before { display: none; }
+#contact .cta-inner { max-width: 550px; }
+#contact .contact-avatar { display: block; width: 104px; height: 104px; object-fit: cover; border-radius: 50%; margin: 0 auto 25px; }
+#contact .contact-title { font-size: clamp(24px, 3vw, 36px); font-weight: 500; line-height: 1.35; letter-spacing: -.6px; color: #fff; margin: 0 auto 32px; text-wrap: balance; }
+#contact .contact-title strong { font-weight: 800; }
+@media (max-width: 768px) {
+  #contact .cta-card { padding: 40px 24px; }
+  #contact .contact-avatar { width: 94px; height: 94px; margin-bottom: 23px; }
+  #contact .contact-title { font-size: clamp(21px, 6vw, 26px); line-height: 1.4; letter-spacing: -.35px; margin-bottom: 30px; }
+  #contact .btn-cta { max-width: 100%; }
+}
+</style>
 </head>
 <body>
 
@@ -59,7 +74,7 @@
         </div>
       </div>
       <h1 class="hero-title">Приведу покупателей недвижимости через интернет-рекламу</h1>
-      <p class="hero-sub">Выстраиваю систему привлечения клиентов с бюджетом до 150 млн ₽ для брокеров, агентств и застройщиков.</p>
+      <p class="hero-sub">Выстраиваю систему привлечения клиентов с бюджетом до 250 млн ₽ для брокеров, агентств и застройщиков.</p>
       <div class="hero-btns">
         <a href="https://t.me/maksimbarrister" target="_blank" rel="noopener" class="btn btn-dark"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="19" height="19" fill="currentColor" style="flex-shrink:0;vertical-align:middle;margin-right:8px;display:inline-block"><path d="M21.5 3.5 2.8 10.7c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 11.1-7c.5-.3 1-.1.6.3l-9 8.1-.3 4.9c.4 0 .6-.2.9-.5l2.4-2.3 4.9 3.6c.9.5 1.6.3 1.8-.8l3.2-15c.3-1.3-.5-2-1.5-1.6Z"/></svg>Написать мне в ТГ</a>
       </div>
@@ -190,7 +205,7 @@
       <ul class="about-feature-list fade-up delay-3">
         <li>4+ года работаю только с проектами в недвижимости</li>
         <li>Работал в маркетинговом агентстве для застройщиков — понимаю как устроен бизнес изнутри</li>
-        <li>Работаю с сегментами от комфорт до делюкс — под каждый своя система</li>
+        <li>Продвигаю недвижимость от комфорт-класса до делюкс — под каждый сегмент своя система.</li>
       </ul>
       <a href="https://t.me/zametkimaksima" target="_blank" rel="noopener" class="tg-link fade-up delay-4">
         Telegram-канал Максима →
@@ -367,9 +382,8 @@
 <section class="cta-section" id="contact">
   <div class="cta-card fade-up">
     <div class="cta-inner">
-      <span class="cta-eyebrow">Следующий шаг</span>
-      <h2 class="cta-title">Хотите стабильный поток клиентов?</h2>
-      <p class="cta-sub">Расскажите о проекте — разберу ситуацию и предложу стратегию</p>
+      <img class="contact-avatar" src="contact-avatar.webp" alt="Максим Денисов" width="230" height="230" loading="lazy" decoding="async">
+      <h2 class="cta-title contact-title"><strong>Напишите мне,</strong> чтобы узнать условия и обсудить ваш проект</h2>
       <a href="https://t.me/maksimbarrister" target="_blank" rel="noopener" class="btn btn-cta"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="19" height="19" fill="currentColor" style="flex-shrink:0;vertical-align:middle;margin-right:8px;display:inline-block"><path d="M21.5 3.5 2.8 10.7c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 11.1-7c.5-.3 1-.1.6.3l-9 8.1-.3 4.9c.4 0 .6-.2.9-.5l2.4-2.3 4.9 3.6c.9.5 1.6.3 1.8-.8l3.2-15c.3-1.3-.5-2-1.5-1.6Z"/></svg>Написать мне в ТГ</a>
     </div>
   </div>
