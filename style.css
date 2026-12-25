@@ -374,3 +374,23 @@ footer{background:var(--text);padding:28px 48px}
   #services .platform-item img{width:26px;height:26px}
 }
 @media(max-width:360px){#services .platform-item{font-size:11px;gap:5px;padding:12px 5px}#services .platform-item img{width:23px;height:23px}}
+
+/* Lighter service accordion headers */
+#services .acc-header{padding:21px 24px;gap:14px}
+#services .acc-left{gap:15px}
+#services .acc-icon-wrap,#services .acc-item.open .acc-icon-wrap{width:26px;height:26px;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--text-mid);overflow:visible}
+#services .acc-icon-wrap svg{width:23px;height:23px}
+#services .acc-item.open .acc-icon-wrap{color:var(--text)}
+#services .acc-name{font-size:18px;font-weight:700;line-height:1.42;letter-spacing:-.25px}
+#services .acc-toggle,#services .acc-item.open .acc-toggle{width:23px;height:23px;border:0;border-radius:0;background:transparent}
+#services .acc-item.open .acc-toggle::before,#services .acc-item.open .acc-toggle::after{background:var(--text)}
+#services .acc-item.open>.acc-header{background:var(--bg-light)}
+#services .service-details{padding:14px 24px 24px 65px}
+@media(max-width:768px){
+  #services .acc-header{padding:17px 18px;gap:12px}
+  #services .acc-left{gap:12px}
+  #services .acc-icon-wrap,#services .acc-item.open .acc-icon-wrap{width:23px;height:23px}
+  #services .acc-icon-wrap svg{width:22px;height:22px}
+  #services .acc-name{font-size:16px;font-weight:700;line-height:1.4;letter-spacing:-.15px}
+  #services .service-details{padding:15px 18px 22px}
+}
