@@ -33,15 +33,21 @@
   const items = document.querySelectorAll('.acc-item');
   if (!items.length) return;
 
+  function setOpen(item, open) {
+    item.classList.toggle('open', open);
+    const header = item.querySelector('.acc-header');
+    const body = item.querySelector('.acc-body');
+    if (header) header.setAttribute('aria-expanded', String(open));
+    if (body) body.inert = !open;
+  }
   items.forEach(function (item) {
     const header = item.querySelector('.acc-header');
     if (!header) return;
+    setOpen(item, item.classList.contains('open'));
     header.addEventListener('click', function () {
       const isOpen = item.classList.contains('open');
-      // Close all
-      items.forEach(function (i) { i.classList.remove('open'); });
-      // Open this one if it was closed
-      if (!isOpen) item.classList.add('open');
+      items.forEach(function (i) { setOpen(i, false); });
+      if (!isOpen) setOpen(item, true);
     });
   });
 })();
