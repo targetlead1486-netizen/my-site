@@ -836,3 +836,8 @@
 @media(min-width:951px) and (max-width:1220px){#services .secondary .svc-card-heading{min-height:140px}}
 @media(min-width:769px) and (max-width:950px){#services .secondary .svc-card-heading{min-height:113px}}
 #services .svc-heading-line .svc-platform-pair{white-space:nowrap}
+
+/* Apply the same detailed step treatment to preparatory services. */
+#services .secondary .svc-detailed-steps li{font-size:14px;line-height:1.55}
+#services .secondary .svc-more-steps{margin-top:12px;padding-top:0}
+#services .secondary .svc-card-actions{margin-top:auto;padding-top:13px}
