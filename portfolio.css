@@ -521,3 +521,56 @@
  #cases .portfolio-feature .portfolio-stack .portfolio-art img:last-child{animation-delay:.7s}
 }
 @keyframes lsr-subtle-pulse{0%,100%{scale:1}50%{scale:1.027}}
+
+/* Readable source screenshots: high-resolution originals, more display area,
+   and nearly static orientation while retaining the approved motion. */
+#cases .portfolio-feature .portfolio-stack .portfolio-art img{
+  image-rendering:auto;transform-origin:center;backface-visibility:visible;
+}
+#cases .portfolio-feature .portfolio-stack .portfolio-art img:first-child{
+  transform:translate(3px,-5px) rotate(-2deg);
+}
+#cases .portfolio-feature .portfolio-stack .portfolio-art img:last-child{
+  transform:translate(-3px,5px) rotate(2deg);margin-left:-12px;
+}
+@media(min-width:1000px){
+  #cases .portfolio-feature .portfolio-stack .portfolio-art{height:320px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img{height:294px}
+}
+@media(min-width:769px) and (max-width:999px){
+  #cases .portfolio-feature .portfolio-stack .portfolio-art{height:268px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img{height:245px}
+}
+@media(max-width:768px){
+  #cases .portfolio-feature .portfolio-stack .portfolio-art{height:238px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img{height:218px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img:last-child{margin-left:-12px}
+}
+@media(max-width:350px){
+  #cases .portfolio-feature .portfolio-stack .portfolio-art{height:212px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img{height:194px}
+}
+@keyframes lsr-subtle-pulse{0%,100%{scale:1}50%{scale:1.016}}
+#cases .kalinka-results{
+  grid-template-rows:35% 65%;padding:2.2cqw 2.8cqw 2.5cqw .1cqw;
+}
+#cases .kalinka-counter{font-size:clamp(34px,10.8cqw,76px)}
+#cases .kalinka-counter-label{font-size:clamp(12.5px,3cqw,21px)}
+#cases .kalinka-ad{left:2.8%;bottom:0;height:100%;transform:rotate(-1deg)}
+#cases .kalinka-stats{right:1.2%;bottom:2.5%;height:96%;transform:rotate(1deg)}
+#cases .kalinka-channel img,#cases .kalinka-evidence-card img{image-rendering:auto;}
+@keyframes kalinka-premium-ad{
+  0%{opacity:.42;transform:translateY(.9cqw) rotate(-1deg)}
+  17%,45%{opacity:1;transform:translateY(0) rotate(-1deg)}
+  70%{opacity:1;transform:translateY(-.3cqw) rotate(-1deg)}
+  95%,100%{opacity:1;transform:translateY(0) rotate(-1deg)}
+}
+@keyframes kalinka-premium-stats{
+  0%,4%{opacity:.35;transform:translateY(.8cqw) rotate(1deg)}
+  21%,45%{opacity:1;transform:translateY(0) rotate(1deg)}
+  70%{opacity:1;transform:translateY(-.35cqw) rotate(1deg)}
+  95%,100%{opacity:1;transform:translateY(0) rotate(1deg)}
+}
+@media(max-width:768px){
+  #cases .kalinka-results{padding:2.4cqw 2.8cqw 2.7cqw .1cqw}
+}
