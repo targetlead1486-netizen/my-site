@@ -820,3 +820,13 @@
  #services .svc-ref-landing .svc-scroll-mobile .svc-ref-architecture{height:54px}
  #services .svc-ref-landing .svc-ref-mobile-copy{gap:3px;padding:3px 2px}
 }
+
+/* A compact gift badge instead of the decorative color swatches. */
+#services .svc-brandbook-gift{position:absolute;z-index:3;right:10px;bottom:13px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#243845;color:#fff;border:1px solid #fff9;border-radius:9px;padding:8px 9px 8px 13px;transform:rotate(5deg);box-shadow:0 7px 18px #2b3d4738}
+#services .svc-brandbook-gift b{font-size:13px;font-weight:800;line-height:1.13;letter-spacing:-.25px}
+#services .svc-gift-icon{width:37px;height:37px;display:grid;place-items:center;flex:none;background:#f0cb45;border-radius:6px;color:#243845}
+#services .svc-gift-icon svg{display:block;width:27px;height:27px}
+@media(max-width:480px){#services .svc-brandbook-gift{right:11px;bottom:12px;gap:8px;padding:7px 8px 7px 11px}#services .svc-brandbook-gift b{font-size:12px}#services .svc-gift-icon{width:32px;height:32px}#services .svc-gift-icon svg{width:24px;height:24px}}
+/* Avoid covering a strategy tile on the narrower service cards. */
+@media(min-width:951px) and (max-width:1220px){#services .brand-visual .brand-board{top:14px}#services .svc-brandbook-gift{bottom:8px}}
+@media(max-width:480px){#services .brand-visual .brand-board{top:13px}#services .svc-brandbook-gift{bottom:8px}}
