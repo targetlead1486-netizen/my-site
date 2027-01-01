@@ -872,7 +872,6 @@
 @media(max-width:768px){#services .svc-outcomes{gap:10px;margin-bottom:12px}#services .svc-outcomes .outcome-copy{font-size:14px;line-height:1.45}#services .svc-process summary{font-size:13px;min-height:42px}}
 @media(prefers-reduced-motion:reduce){#services .svc-process summary svg{transition:none}}
 
-#services .svc-cost-note{margin-top:14px;color:#686862;font-size:12px;line-height:1.55;text-align:left}
 #services .svc-process summary .svc-process-count{color:#75736c}
 
 /* Calm editorial work plan, distinct from the client outcomes. */
@@ -906,3 +905,44 @@
 #services .svc-card-actions,#services .secondary .svc-card-actions{margin-top:auto;padding-top:12px}
 @media(max-width:768px){#services .svc-benefits summary{min-height:43px}#services .svc-benefits .svc-outcomes{padding-bottom:12px}#services .svc-benefits .svc-outcomes .outcome-copy{font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){#services .svc-benefits summary svg{transition:none}}
+
+/* Restrained editorial layout, no additional decorative elements. */
+#services .service-card{border:1px solid #e8e7e2;border-radius:17px}
+#services .service-card:hover{box-shadow:0 10px 24px #22222208;transform:none}
+#services .service-card .visual{margin:0 10px;border-radius:12px}
+#services .card-content{padding-top:17px}
+#services .secondary .card-content{padding-top:17px}
+#services .svc-benefits{border:0;border-radius:8px;background:#f6f3e7;margin-bottom:5px}
+#services .svc-benefits summary{padding:10px 12px;min-height:44px}
+#services .svc-process{border-top:1px solid #eae8e2;margin-top:0}
+#services .svc-process summary{min-height:44px;color:#4e4e48;padding:0 12px}
+#services .svc-process-list{padding:0 12px 0}
+#services .svc-process-list li{display:block;padding:9px 0;border-bottom:1px solid #eeece7}
+#services .svc-process-list li:last-child{border-bottom:0}
+#services .svc-service-cost{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;font-size:23px;font-weight:800;letter-spacing:-.7px;line-height:1.28;color:#202020;padding:13px 0 3px;margin:6px 12px 4px;border-top:1px solid #eae8e2}
+#services .svc-service-cost span{font-size:13px;font-weight:500;letter-spacing:0;color:#66665e}
+#services .svc-card-actions,#services .secondary .svc-card-actions{padding-top:11px}
+@media(min-width:951px){#services .grid{gap:16px}}
+@media(max-width:768px){
+ #services .card-content,#services .secondary .card-content{padding-top:14px}
+ #services .svc-service-cost{font-size:22px}
+}
+@media(max-width:480px){
+ /* Keep both real source examples and the same animation, but make the ad
+    photo and offer use a compact two-column row; notifications remain legible. */
+ #services .visual.vk-visual.svc-layout{height:auto;min-height:0;grid-template-rows:auto;padding:10px;gap:0}
+ #services .vk-composition{display:grid;grid-template-columns:minmax(0,1fr);height:auto;max-width:100%;gap:8px;align-items:center}
+ #services .vk-composition .svc-ad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;gap:5px 8px;padding:8px}
+ #services .vk-composition .svc-ad-head{grid-column:1/-1;margin-bottom:0}
+ #services .vk-composition .svc-ad>.svc-photo{height:92px;width:100%;object-fit:cover;object-position:center}
+ #services .vk-composition .svc-ad-text{padding:0;gap:4px;line-height:1.2}
+ #services .vk-composition .svc-ad-text b{font-size:12px}
+ #services .vk-composition .svc-ad-text small{font-size:9px}
+ #services .vk-composition .svc-button{font-size:8px;padding:6px 4px}
+ #services .svc-vk-leads{width:min(100%,268px);justify-self:center;padding:6px}
+ #services .svc-leads-head{padding:3px 4px 6px}
+ #services .svc-leads-head b{font-size:11px}
+ #services .svc-leads-image{width:100%;height:auto}
+ #services .svc-leads-reveal{height:auto;min-height:0}
+}
+@media(max-width:360px){#services .vk-composition .svc-ad>.svc-photo{height:85px}#services .vk-composition .svc-ad-text b{font-size:11px}#services .vk-composition .svc-ad-text small{font-size:8px}}
