@@ -887,3 +887,22 @@
 #services .svc-process-list .outcome-copy strong{font-weight:700;color:#282a25}
 #services .svc-outcomes .outcome-copy strong{font-weight:750;color:#202020}
 @media(max-width:768px){#services .svc-process-list li{gap:9px;padding:9px 0;grid-template-columns:23px minmax(0,1fr)}}
+
+/* Two independent disclosures. Benefits have a restrained warm surface; work plan stays neutral. */
+#services .svc-benefits{background:#f8f5e5;border:1px solid #eeead6;border-radius:10px;margin-bottom:7px;min-width:0}
+#services .svc-benefits summary{font-size:14px;font-weight:800;line-height:1.35;color:#26251e;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:10px 12px;list-style:none;cursor:pointer}
+#services .svc-benefits summary::-webkit-details-marker{display:none}
+#services .svc-benefits summary svg{flex:none;color:#756c35;transition:transform .2s ease}
+#services .svc-benefits[open] summary svg{transform:rotate(180deg)}
+#services .svc-benefits summary:focus-visible{outline:2px solid #928b62;outline-offset:3px;border-radius:7px}
+#services .svc-benefits summary.svc-pointer-focus:focus{outline:none;box-shadow:none}
+#services .svc-benefits .svc-outcomes{margin:0;padding:2px 12px 13px;border-top:0;gap:9px}
+#services .svc-benefits .svc-outcomes .outcome-copy{font-size:14px;line-height:1.5}
+#services .svc-benefits .svc-outcomes .outcome-check{color:#8f8325}
+#services .svc-process{margin-top:0;border-top:1px solid #eeece6}
+#services .svc-process summary{padding:0 12px;color:#686862;font-size:13.5px}
+#services .svc-process-list{padding-left:12px;padding-right:12px}
+#services .grid:has(.svc-benefits[open]),#services .grid:has(.svc-process[open]){align-items:start}
+#services .svc-card-actions,#services .secondary .svc-card-actions{margin-top:auto;padding-top:12px}
+@media(max-width:768px){#services .svc-benefits summary{min-height:43px}#services .svc-benefits .svc-outcomes{padding-bottom:12px}#services .svc-benefits .svc-outcomes .outcome-copy{font-size:13.5px}}
+@media(prefers-reduced-motion:reduce){#services .svc-benefits summary svg{transition:none}}
