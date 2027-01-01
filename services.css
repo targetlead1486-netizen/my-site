@@ -874,3 +874,16 @@
 
 #services .svc-cost-note{margin-top:14px;color:#686862;font-size:12px;line-height:1.55;text-align:left}
 #services .svc-process summary .svc-process-count{color:#75736c}
+
+/* Calm editorial work plan, distinct from the client outcomes. */
+#services .svc-process summary{font-weight:700;color:#55564e;min-height:44px}
+#services .svc-process summary:focus-visible{outline:2px solid #92968c;outline-offset:3px;border-radius:4px}
+#services .svc-process summary.svc-pointer-focus:focus{outline:none;box-shadow:none}
+#services .svc-process-list{display:block;padding:0 0 8px;list-style:none}
+#services .svc-process-list li{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:start;gap:12px;padding:10px 0;margin:0;border-bottom:1px solid #eeece7}
+#services .svc-process-list li:last-child{border-bottom:0}
+#services .svc-process-list .svc-step-number{font-variant-numeric:tabular-nums;font-weight:600;letter-spacing:.25px;color:#777970;font-size:12px;line-height:1.55;padding-top:1px}
+#services .svc-process-list .outcome-copy{font-size:13px;font-weight:400;line-height:1.55;color:#55564e}
+#services .svc-process-list .outcome-copy strong{font-weight:700;color:#282a25}
+#services .svc-outcomes .outcome-copy strong{font-weight:750;color:#202020}
+@media(max-width:768px){#services .svc-process-list li{gap:9px;padding:9px 0;grid-template-columns:23px minmax(0,1fr)}}
