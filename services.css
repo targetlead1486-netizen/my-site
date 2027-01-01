@@ -959,3 +959,38 @@
  #services .svc-benefits summary,#services .svc-process summary{font-size:16px;min-height:44px}
  #services .svc-primary-cta{font-size:16px}
 }
+
+/* VK service: white two-column cover, platform identity on the left, single ad on the right. */
+#services .svc-vk-card .visual.svc-vk-hero{
+ background:#fff;height:340px;grid-template-rows:minmax(0,1fr);
+ padding:20px 19px;margin:0 10px;overflow:hidden;align-items:center;
+}
+#services .svc-vk-card .svc-vk-hero .vk-composition{
+ width:100%;max-width:none;height:100%;display:grid;
+ grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);
+ grid-template-rows:auto;gap:14px;align-items:center;
+}
+#services .svc-vk-identity{min-width:0;display:grid;align-content:center;justify-items:start;gap:15px;text-align:left;padding-left:4px}
+#services .svc-vk-identity .svc-heading-logos .vk-logo{width:53px;height:53px;border-radius:12px;background:#2c80fb}
+#services .svc-vk-identity .svc-heading-logos .vk-logo svg{width:41px;height:41px}
+#services .svc-vk-identity h4{font-family:ServiceManrope,Arial,sans-serif;font-size:clamp(18px,1.65vw,24px);font-weight:800;line-height:1.24;letter-spacing:-.6px;color:#1a1a1a;text-align:left}
+#services .svc-vk-hero .vk-composition .svc-ad{display:block;width:100%;max-width:290px;justify-self:end;padding:10px;border:1px solid #e8e8e6;border-radius:11px;box-shadow:0 5px 16px #22222210;background:#fff}
+#services .svc-vk-hero .vk-composition .svc-ad>.svc-photo{height:clamp(90px,9vw,135px);width:100%;object-fit:cover}
+#services .svc-vk-hero .vk-composition .svc-ad-text{padding-top:8px;display:grid;gap:4px}
+#services .svc-vk-hero .vk-composition .svc-ad-text b{font-size:13px}
+#services .svc-vk-hero .vk-composition .svc-ad-text small{font-size:10px}
+@media(min-width:951px) and (max-width:1220px){#services .svc-vk-card .visual.svc-vk-hero{height:366px;padding:15px 10px}#services .svc-vk-card .svc-vk-hero .vk-composition{gap:10px}#services .svc-vk-identity h4{font-size:18px}}
+@media(min-width:481px) and (max-width:950px){#services .svc-vk-card .visual.svc-vk-hero{height:344px}#services .svc-vk-identity h4{font-size:20px}}
+@media(max-width:480px){
+ #services .svc-vk-card .visual.svc-vk-hero{height:auto;min-height:0;padding:16px 12px 12px;grid-template-rows:auto}
+ #services .svc-vk-card .svc-vk-hero .vk-composition{height:auto;grid-template-columns:1fr;grid-template-rows:auto auto;gap:15px;justify-items:start}
+ #services .svc-vk-identity{padding-left:0;gap:9px}
+ #services .svc-vk-identity .svc-heading-logos .vk-logo{width:42px;height:42px;border-radius:10px}
+ #services .svc-vk-identity .svc-heading-logos .vk-logo svg{width:33px;height:33px}
+ #services .svc-vk-identity h4{font-size:22px;letter-spacing:-.55px}
+ #services .svc-vk-hero .vk-composition .svc-ad{justify-self:end;width:100%;max-width:290px;padding:9px}
+ #services .svc-vk-hero .vk-composition .svc-ad>.svc-photo{height:112px}
+ #services .svc-vk-hero .vk-composition .svc-ad-text b{font-size:12px}
+ #services .svc-vk-hero .vk-composition .svc-ad-text small{font-size:9px}
+ #services .svc-vk-hero .vk-composition .svc-button{font-size:9px}
+}
