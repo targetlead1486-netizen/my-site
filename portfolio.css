@@ -1,0 +1,523 @@
+/* Portfolio gallery / LSR detail — preserves the original Manrope, yellow and warm-white identity. */
+#cases .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#cases .portfolio-grid .case-card{padding:0;min-height:0;border-radius:20px;box-shadow:none;overflow:hidden}
+#cases .portfolio-grid .case-card:hover{transform:translateY(-3px);border-color:#b9ab2c;box-shadow:0 12px 32px #0000000c}
+#cases .portfolio-grid .case-card::before{display:none}
+#cases .portfolio-feature,#cases .portfolio-wide{grid-column:1/-1;display:grid;grid-template-columns:1.04fr 1fr}
+.portfolio-visual{min-width:0;background:#f1efea;padding:20px 24px 24px;display:flex;flex-direction:column;justify-content:center;gap:14px;overflow:hidden}
+.portfolio-visual-label{font-size:12px;font-weight:700;color:#595650;text-align:center;line-height:1.4}
+.portfolio-art{display:flex;align-items:center;justify-content:center;gap:16px;min-width:0;min-height:0}
+.portfolio-art img{height:228px;max-width:100%;width:auto;object-fit:contain;display:block;border-radius:6px;min-width:0}
+.portfolio-visual-pair .portfolio-art img{max-width:46%;height:228px;object-fit:contain}
+.portfolio-feature .portfolio-art img,.detail-hero .portfolio-art img{height:320px;max-width:46%;object-fit:contain}
+.portfolio-feature .portfolio-visual{padding:28px 20px}
+.portfolio-copy{display:flex;flex-direction:column;padding:26px 28px;min-width:0}
+#cases .portfolio-copy .portfolio-client,.portfolio-detail .portfolio-client{display:flex;gap:12px;align-items:center;min-height:0;margin:0 0 16px}
+#cases .portfolio-client .case-avatar,.portfolio-detail .portfolio-client .case-avatar{width:52px;height:52px;flex:0 0 52px;border-radius:50%;object-fit:cover}
+.portfolio-client .case-client-name{font-weight:800;font-size:17px;line-height:1.25;color:var(--text)}
+.portfolio-client .case-client-segment{font-size:13px;font-weight:500;line-height:1.4;margin-top:3px;color:var(--text-mid)}
+#cases .portfolio-grid .case-name{font-size:clamp(20px,2.1vw,28px);line-height:1.22;letter-spacing:-.7px;margin:0 0 18px;font-weight:800;flex:1}
+#cases .portfolio-feature .case-name{font-size:clamp(28px,3vw,42px);letter-spacing:-1.3px;line-height:1.13}
+.portfolio-context{font-size:15px;line-height:1.5;color:var(--text-mid);margin:-5px 0 16px}
+.portfolio-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;border-top:1px solid var(--border);padding:16px 0 20px;margin-top:auto}
+.portfolio-metrics strong{font-size:clamp(25px,3vw,36px);line-height:1.05;letter-spacing:-1px;display:block;font-weight:800;white-space:nowrap}
+.portfolio-metrics span{display:block;color:var(--text-mid);font-size:13px;margin-top:7px;line-height:1.4}
+.portfolio-action{display:block;text-align:center;background:#1a1a1a;color:white;font-size:15px;font-weight:800;border-radius:10px;padding:13px 15px;transition:background .2s}
+.case-card:hover .portfolio-action{background:#353535}
+#cases .portfolio-wide .portfolio-visual{min-height:300px}
+.portfolio-detail .case-header{padding:116px 48px 45px}
+.portfolio-detail .case-header-inner,.portfolio-detail .case-body{max-width:1240px}
+.portfolio-detail .back-btn{margin-bottom:24px}
+.detail-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
+.detail-hero .portfolio-visual{border-radius:20px;padding:20px 16px}
+.portfolio-detail .case-h1{font-size:clamp(34px,4.2vw,56px);line-height:1.1;letter-spacing:-1.9px;max-width:780px}
+.portfolio-detail .case-lead{font-size:17px;line-height:1.55}
+.detail-period{font-size:13px;color:var(--text-mid);margin-top:16px;font-weight:650}
+.portfolio-detail .metrics-strip{margin:28px 0 0}
+.portfolio-detail .metric{text-align:left;padding:22px 24px}
+.portfolio-detail .metric-num{font-size:clamp(30px,3.8vw,48px)}
+.portfolio-detail .metric-label{color:var(--text-mid);font-size:14px;letter-spacing:0;text-transform:none;font-weight:600;line-height:1.4}
+.portfolio-detail .case-body{padding:44px 48px 60px}
+.portfolio-detail h2{font-size:clamp(27px,3vw,38px);font-weight:800;letter-spacing:-1px;line-height:1.2}
+.portfolio-intro{margin-bottom:48px}
+.portfolio-intro p,.portfolio-results>p{font-size:17px;color:var(--text-mid);line-height:1.7;max-width:850px;margin:16px 0 22px}
+.intro-goals,.result-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.intro-goals>div,.result-summary>div{background:var(--bg-light);padding:20px 24px;border-radius:14px}
+.intro-goals strong,.result-summary strong{display:block;font-size:36px;font-weight:800;letter-spacing:-1px;line-height:1.25}
+.intro-goals span,.result-summary span{font-size:14px;color:var(--text-mid);line-height:1.4;display:block;margin-top:5px}
+.process-heading{margin-bottom:8px}.process-heading p{font-size:16px;color:var(--text-mid);margin-top:9px}
+.portfolio-stage{padding:26px 0 28px;border-bottom:1px solid var(--border)}
+.stage-heading{display:grid;grid-template-columns:46px minmax(0,1fr);gap:18px;margin:0 0 18px}
+.stage-number{background:var(--accent);border-radius:9px;align-self:start;padding:9px 10px;text-align:center;font-size:17px;font-weight:800;line-height:1.45}
+.stage-heading h3{font-size:clamp(21px,2.4vw,27px);line-height:1.25;letter-spacing:-.5px;font-weight:800;margin-bottom:8px}
+.stage-heading p{font-size:16px;color:var(--text-mid);line-height:1.65;max-width:900px}
+.method-grid,.stage-result{margin-left:64px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.method-grid>div,.stage-result>div{background:var(--bg-light);border:1px solid var(--border);padding:18px;border-radius:12px}
+.method-grid strong,.stage-result strong{display:block;font-size:18px;font-weight:800;line-height:1.3;margin-bottom:7px}
+.method-grid span,.stage-result span{font-size:14px;line-height:1.45;display:block;color:var(--text-mid)}
+.stage-result strong{font-size:clamp(20px,2.7vw,32px);letter-spacing:-.5px}
+.proof-gallery{margin-left:64px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.evidence{min-width:0}
+.evidence-zoom{display:flex;align-items:center;justify-content:center;width:100%;height:332px;padding:12px;background:var(--bg-light);border:1px solid var(--border);border-radius:13px;cursor:zoom-in}
+.evidence-zoom img{width:auto;height:auto;max-height:100%;max-width:100%;object-fit:contain;border-radius:5px}
+.evidence-zoom:hover{border-color:var(--accent-hover)}
+.evidence figcaption,.proof-note,.portfolio-chart figcaption{font-size:13px;color:var(--text-mid);line-height:1.5;margin:8px 0 0}
+.proof-note{margin-left:64px}
+.proof-gallery-single{margin-top:16px;grid-template-columns:minmax(0,290px)}
+.portfolio-results{margin-top:42px}
+.portfolio-chart{border:1px solid var(--border);border-radius:17px;padding:24px;margin-top:20px}
+.chart-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.chart-top h3{font-size:20px;line-height:1.3;letter-spacing:-.3px}
+.chart-top p{font-size:13px;color:var(--text-mid);margin-top:6px}
+.chart-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--text-mid)}
+.chart-legend span{display:flex;align-items:center;gap:6px}
+.chart-legend i{width:12px;height:12px;background:var(--accent);display:inline-block;border-radius:3px}
+.chart-legend span:last-child i{background:var(--text)}
+.month-chart{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:9px;align-items:end;min-height:230px;padding:16px 0 8px}
+.month-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0;gap:6px}
+.month-value,.month-name{font-size:12px;line-height:1.2;color:var(--text-mid);font-weight:700}
+.month-bar{height:calc(1.45px * var(--h, 100));width:80%;background:var(--accent);border-radius:6px 6px 0 0;position:relative;overflow:hidden}
+.month-bar i{position:absolute;bottom:0;left:0;right:0;height:var(--vk);background:var(--text)}
+.result-summary{margin-top:16px}
+.evidence-dialog{position:fixed;inset:0;margin:auto;max-width:min(90vw,950px);max-height:90vh;padding:48px 20px 20px;border:0;border-radius:14px;background:white;overflow:auto}
+.evidence-dialog::backdrop{background:#000b}
+.evidence-dialog img{max-height:76vh;max-width:100%;margin:auto}
+.evidence-close{position:absolute;right:10px;top:8px;width:36px;height:36px;line-height:1;border:1px solid var(--border);border-radius:50%;background:white;font-size:27px;cursor:pointer}
+@media(min-width:769px){#cases .portfolio-card:not(.portfolio-wide) .portfolio-copy{flex:1}#cases .portfolio-wide .portfolio-copy{justify-content:center}#cases .portfolio-wide .case-name{flex:0}}
+@media(max-width:768px){
+ #cases .portfolio-grid{grid-template-columns:1fr;gap:14px}
+ #cases .portfolio-feature,#cases .portfolio-wide{grid-column:auto;display:flex;flex-direction:column}
+ #cases .portfolio-grid .case-card{padding:0;border-radius:16px}
+ .portfolio-visual,.portfolio-feature .portfolio-visual,.detail-hero .portfolio-visual{padding:15px 12px}
+ .portfolio-art{gap:10px}
+ .portfolio-art img,.portfolio-visual-pair .portfolio-art img,.portfolio-feature .portfolio-art img,.detail-hero .portfolio-art img{height:190px}
+ #cases .portfolio-wide .portfolio-visual{min-height:0}
+ .portfolio-copy{padding:20px}
+ #cases .portfolio-feature .case-name{font-size:26px;letter-spacing:-.7px}
+ #cases .portfolio-grid .case-name{font-size:22px}
+ .portfolio-metrics{padding:14px 0 16px;gap:10px}
+ .portfolio-metrics strong{font-size:28px}
+ .portfolio-detail .case-header{padding:92px 20px 30px}
+ .detail-hero{grid-template-columns:1fr;gap:20px}
+ .portfolio-detail .case-h1{font-size:34px;letter-spacing:-1px}
+ .portfolio-detail .case-lead{font-size:16px}
+ .portfolio-detail .metrics-strip{grid-template-columns:1fr;margin-top:20px}
+ .portfolio-detail .metric{display:flex;align-items:center;gap:14px;padding:16px}
+ .portfolio-detail .metric-num{font-size:30px;flex:0 0 100px;margin:0;letter-spacing:-1px}
+ .portfolio-detail .metric-label{font-size:13px}
+ .portfolio-detail .case-body{padding:32px 20px 42px}
+ .intro-goals,.result-summary{gap:8px}
+ .intro-goals>div,.result-summary>div{padding:15px}
+ .intro-goals strong,.result-summary strong{font-size:30px}
+ .intro-goals span,.result-summary span{font-size:13px}
+ .portfolio-intro{margin-bottom:34px}
+ .stage-heading{grid-template-columns:36px minmax(0,1fr);gap:12px;margin-bottom:14px}
+ .stage-number{font-size:14px;padding:8px 6px}
+ .stage-heading p{font-size:15px}
+ .method-grid,.stage-result,.proof-gallery{margin-left:0;grid-template-columns:1fr;gap:10px}
+ .method-grid>div,.stage-result>div{padding:14px}
+ .proof-note{margin-left:0}
+ .evidence-zoom{height:280px}
+ .proof-gallery-single{grid-template-columns:1fr}
+ .portfolio-chart{padding:15px}
+ .chart-top{flex-direction:column;gap:8px}
+ .chart-legend{gap:10px;font-size:11px}
+ .month-chart{gap:3px;min-height:195px}
+ .month-bar{width:90%}
+ .month-value,.month-name{font-size:10px}
+ .portfolio-detail .case-cta-box{margin-top:36px;padding:24px 18px}
+}
+@media (prefers-reduced-motion:reduce){.portfolio-grid .fade-up,.portfolio-detail .fade-up{opacity:1;transform:none;transition:none}}
+
+#cases .portfolio-card:not(.portfolio-wide) .portfolio-visual{flex:none;min-height:282px}
+#cases .portfolio-card:not(.portfolio-wide) .portfolio-art{flex:none}
+.budget-stage-visual{display:grid;grid-template-columns:1fr minmax(0,250px);gap:20px;align-items:center;margin-left:64px}.budget-stage-visual .stage-result{margin-left:0;grid-template-columns:1fr;gap:10px}.budget-stage-visual .proof-gallery{margin:0;grid-template-columns:1fr}.budget-stage-visual .evidence-zoom{height:310px}.budget-stage-visual .stage-result>div{padding:14px 18px}@media(max-width:768px){#cases .portfolio-card:not(.portfolio-wide) .portfolio-visual{min-height:0}.budget-stage-visual{margin-left:0;grid-template-columns:1fr}.budget-stage-visual .evidence-zoom{height:270px}}
+
+/* Revised flagship cover: shared surface, stacked real ad cards, full-width CTA. */
+#cases .portfolio-grid .portfolio-feature{
+  grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+  grid-template-areas:"copy art" "action action";
+  align-items:center;
+  gap:20px 24px;
+  padding:28px 30px 24px;
+  background:#fff;
+}
+#cases .portfolio-feature .portfolio-copy{grid-area:copy;padding:10px 0 8px;display:block}
+#cases .portfolio-feature .portfolio-client{margin-bottom:20px}
+#cases .portfolio-feature .case-name{
+  font-size:clamp(28px,3.35vw,46px);
+  letter-spacing:-1.45px;line-height:1.13;
+  margin-bottom:16px;max-width:760px;flex:none
+}
+#cases .portfolio-feature .portfolio-context{margin:0;max-width:580px;font-size:16px;line-height:1.55}
+#cases .portfolio-feature .portfolio-stack{grid-area:art;background:#fff;padding:6px 12px;overflow:visible}
+#cases .portfolio-feature .portfolio-stack .portfolio-art{
+  position:relative;display:flex;justify-content:center;align-items:center;
+  height:306px;gap:0;isolation:isolate
+}
+#cases .portfolio-feature .portfolio-stack .portfolio-art img{
+  max-width:none;width:auto;height:282px;object-fit:contain;flex:0 1 auto;
+  border:1px solid #e6e3dd;border-radius:12px;background:white;
+  box-shadow:0 7px 22px #1a1a1a15;
+}
+#cases .portfolio-feature .portfolio-stack .portfolio-art img:first-child{
+  transform:translate(8px,-9px) rotate(-5deg);z-index:1
+}
+#cases .portfolio-feature .portfolio-stack .portfolio-art img:last-child{
+  transform:translate(-5px,10px) rotate(5deg);margin-left:-52px;z-index:2
+}
+#cases .portfolio-feature .portfolio-feature-action{grid-area:action;width:100%;margin:0;padding:16px 18px;font-size:16px}
+@media(min-width:769px) and (max-width:1070px){
+  #cases .portfolio-grid .portfolio-feature{gap:14px;padding:24px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art{height:248px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img{height:222px}
+}
+@media(max-width:768px){
+  #cases .portfolio-grid .portfolio-feature{
+    display:flex;flex-direction:column;align-items:stretch;
+    padding:20px;gap:14px;
+  }
+  #cases .portfolio-feature .portfolio-copy{padding:0}
+  #cases .portfolio-feature .portfolio-client{margin-bottom:15px}
+  #cases .portfolio-feature .case-name{font-size:26px;letter-spacing:-.7px;margin-bottom:12px}
+  #cases .portfolio-feature .portfolio-context{font-size:14px;line-height:1.45}
+  #cases .portfolio-feature .portfolio-stack{padding:4px 0}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art{height:224px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img{height:200px;border-radius:9px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img:last-child{margin-left:-38px}
+  #cases .portfolio-feature .portfolio-feature-action{padding:14px 12px;font-size:15px}
+}
+@media(max-width:350px){
+  #cases .portfolio-feature .portfolio-stack .portfolio-art{height:202px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img{height:178px}
+}
+
+/* Flagship card: stronger client identity and tighter desktop rhythm. */
+@media(min-width:1000px){
+  #cases .portfolio-grid .portfolio-feature{
+    padding:24px 30px 22px;
+    gap:12px 24px;
+  }
+  #cases .portfolio-feature .portfolio-copy{padding:0}
+  #cases .portfolio-feature .portfolio-client{
+    gap:16px;margin-bottom:18px;
+  }
+  #cases .portfolio-feature .portfolio-client .case-avatar{
+    width:76px;height:76px;flex-basis:76px
+  }
+  #cases .portfolio-feature .portfolio-client .case-client-name{
+    font-size:26px;line-height:1.15;letter-spacing:-.4px
+  }
+  #cases .portfolio-feature .portfolio-client .case-client-segment{
+    font-size:15px;margin-top:5px
+  }
+  #cases .portfolio-feature .case-name{
+    font-size:clamp(34px,3.35vw,46px);
+    margin-bottom:13px;
+  }
+  #cases .portfolio-feature .portfolio-stack{padding:0 12px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art{height:292px}
+  #cases .portfolio-feature .portfolio-stack .portfolio-art img{height:268px}
+  #cases .portfolio-feature .portfolio-feature-action{padding:15px 18px}
+}
+
+/* Udovenko: five original creatives arranged as a compact editorial fan. */
+#cases .portfolio-card .portfolio-visual.portfolio-fan{
+  padding:0;gap:0;min-height:282px;justify-content:center;
+  position:relative;overflow:hidden;background:#f1efea;
+}
+#cases .portfolio-fan .fan-stage{
+  position:relative;width:100%;height:282px;isolation:isolate;
+}
+#cases .portfolio-fan .fan-stage img{
+  position:absolute;display:block;width:var(--w);height:auto;max-width:none;
+  aspect-ratio:16/9;object-fit:contain;left:var(--x);top:var(--y);
+  box-sizing:border-box;transform:translate(-50%,-50%) rotate(var(--r));
+  z-index:var(--z);border:3px solid #fff;border-radius:8px;
+  background:#fff;box-shadow:0 10px 24px rgba(26,26,26,.17);
+}
+#cases .portfolio-fan .fan-stage img:nth-child(1){--x:7%;--y:45%;--w:42%;--r:10deg;--z:1}
+#cases .portfolio-fan .fan-stage img:nth-child(2){--x:27%;--y:49%;--w:45%;--r:-13deg;--z:3}
+#cases .portfolio-fan .fan-stage img:nth-child(3){--x:50%;--y:53%;--w:49%;--r:0deg;--z:5}
+#cases .portfolio-fan .fan-stage img:nth-child(4){--x:73%;--y:49%;--w:45%;--r:13deg;--z:3}
+#cases .portfolio-fan .fan-stage img:nth-child(5){--x:93%;--y:45%;--w:42%;--r:-10deg;--z:1}
+@media(max-width:768px){
+  #cases .portfolio-card .portfolio-visual.portfolio-fan{min-height:0}
+  #cases .portfolio-fan .fan-stage{height:clamp(170px,53vw,250px)}
+  #cases .portfolio-fan .fan-stage img{border-width:2px;border-radius:6px;box-shadow:0 7px 15px #1a1a1a26}
+  #cases .portfolio-fan .fan-stage img:nth-child(1){--x:8%;--w:45%}
+  #cases .portfolio-fan .fan-stage img:nth-child(2){--x:27%;--w:48%}
+  #cases .portfolio-fan .fan-stage img:nth-child(3){--w:53%}
+  #cases .portfolio-fan .fan-stage img:nth-child(4){--x:73%;--w:48%}
+  #cases .portfolio-fan .fan-stage img:nth-child(5){--x:92%;--w:45%}
+}
+
+
+/* Rightward carousel: transform-only glide, hidden edge handoff. */
+#cases .portfolio-fan .fan-stage{
+  container-type:size;
+  --fan-edge-x:43cqw;--fan-center-w:49%;
+  --fan-edge-scale:.857;--fan-side-scale:.918;
+}
+@media(max-width:768px){
+  #cases .portfolio-fan .fan-stage{
+    --fan-edge-x:42cqw;--fan-center-w:53%;
+    --fan-edge-scale:.849;--fan-side-scale:.906;
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  #cases .portfolio-fan .fan-stage img{
+    left:50%;top:50%;width:var(--fan-center-w);
+    animation:udovenko-glide 20s cubic-bezier(.42,0,.58,1) infinite both;
+    will-change:transform,opacity;
+    transform-origin:50% 50%;
+  }
+  #cases .portfolio-fan .fan-stage img:nth-child(1){animation-delay:0s}
+  #cases .portfolio-fan .fan-stage img:nth-child(2){animation-delay:-4s}
+  #cases .portfolio-fan .fan-stage img:nth-child(3){animation-delay:-8s}
+  #cases .portfolio-fan .fan-stage img:nth-child(4){animation-delay:-12s}
+  #cases .portfolio-fan .fan-stage img:nth-child(5){animation-delay:-16s}
+  #cases .portfolio-card:focus-visible .fan-stage img{animation-play-state:paused}
+  @media(hover:hover){
+    #cases .portfolio-fan:hover .fan-stage img{animation-play-state:paused}
+  }
+}
+@keyframes udovenko-glide{
+  0%,10%{transform:translate(-50%,-50%) translate(calc(-1 * var(--fan-edge-x)),-5cqh) rotate(10deg) scale(var(--fan-edge-scale));z-index:1;opacity:1}
+  20%,30%{transform:translate(-50%,-50%) translate(-23cqw,-1cqh) rotate(-13deg) scale(var(--fan-side-scale));z-index:3;opacity:1}
+  40%,50%{transform:translate(-50%,-50%) translate(0,3cqh) rotate(0deg) scale(1);z-index:5;opacity:1}
+  60%,70%{transform:translate(-50%,-50%) translate(23cqw,-1cqh) rotate(13deg) scale(var(--fan-side-scale));z-index:3;opacity:1}
+  80%,90%{transform:translate(-50%,-50%) translate(var(--fan-edge-x),-5cqh) rotate(-10deg) scale(var(--fan-edge-scale));z-index:1;opacity:1}
+  94.8%{transform:translate(-50%,-50%) translate(82cqw,-5cqh) rotate(-10deg) scale(var(--fan-edge-scale));z-index:0;opacity:0;animation-timing-function:steps(1,end)}
+  95%{transform:translate(-50%,-50%) translate(-82cqw,-5cqh) rotate(10deg) scale(var(--fan-edge-scale));z-index:0;opacity:0}
+  100%{transform:translate(-50%,-50%) translate(calc(-1 * var(--fan-edge-x)),-5cqh) rotate(10deg) scale(var(--fan-edge-scale));z-index:1;opacity:1}
+}
+
+/* Komarov: an illustrated city view with an animated, verified case metric. */
+#cases .portfolio-card .portfolio-visual.komarov-motion{
+  position:relative;display:block;padding:0;gap:0;min-height:282px;height:282px;overflow:hidden;
+  background:#d3dfe9;isolation:isolate;
+}
+#cases .komarov-motion .komarov-architecture{
+  position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 100%;
+}
+#cases .komarov-result{
+  position:absolute;top:0;bottom:0;right:4%;width:53%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;padding:0 0 24px;color:#192229;
+}
+#cases .komarov-counter-window{
+  font-size:clamp(48px,6.1vw,86px);
+  font-weight:800;letter-spacing:-.055em;font-variant-numeric:tabular-nums;
+  height:1.04em;line-height:1.04;overflow:hidden;width:100%;
+}
+#cases .komarov-counter-reel{
+  display:flex;flex-direction:column;align-items:center;
+  transform:translate3d(0,-96.6666667%,0);
+}
+#cases .komarov-counter-reel>span{display:block;height:1.04em;line-height:1.04;flex:0 0 1.04em}
+#cases .komarov-counter-label{
+  font-size:clamp(14px,1.5vw,19px);font-weight:750;line-height:1.2;letter-spacing:-.4px;margin-top:3px
+}
+#cases .komarov-icons{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;}
+#cases .komarov-icon{
+  width:46px;height:46px;display:grid;place-items:center;flex:none;border-radius:50%;
+  color:#1a1a1a;background:#fff;box-shadow:0 4px 12px rgba(27,30,34,.10)
+}
+#cases .komarov-icon:nth-child(2){background:#e2d042}
+#cases .komarov-icon svg{width:26px;height:26px}
+@media(prefers-reduced-motion:no-preference){
+  #cases .komarov-motion.is-playing .komarov-counter-reel{animation:komarov-count-cycle 6s linear infinite both}
+  #cases .komarov-motion.is-playing .komarov-icon{animation:komarov-person-cycle 6s cubic-bezier(.16,1,.3,1) infinite both}
+  #cases .komarov-motion.is-playing .komarov-icon:nth-child(2){animation-name:komarov-money-cycle}
+  #cases .portfolio-card:focus-visible .komarov-motion *{animation-play-state:paused}
+}
+@keyframes komarov-count-cycle{
+  0%{transform:translate3d(0,0,0);opacity:1;animation-timing-function:steps(29,end)}
+  23.333%,86%{transform:translate3d(0,-96.6666667%,0);opacity:1}
+  93%{transform:translate3d(0,-96.6666667%,0);opacity:0;animation-timing-function:steps(1,end)}
+  94%{transform:translate3d(0,0,0);opacity:0}
+  100%{transform:translate3d(0,0,0);opacity:1}
+}
+@keyframes komarov-person-cycle{
+  0%,22.5%{opacity:0;transform:translateY(12px) scale(.8)}
+  32%,86%{opacity:1;transform:translateY(0) scale(1)}
+  94%,100%{opacity:0;transform:translateY(5px) scale(.95)}
+}
+@keyframes komarov-money-cycle{
+  0%,25.5%{opacity:0;transform:translateY(12px) scale(.8)}
+  35%,86%{opacity:1;transform:translateY(0) scale(1)}
+  94%,100%{opacity:0;transform:translateY(5px) scale(.95)}
+}
+@media(max-width:768px){
+  #cases .portfolio-card .portfolio-visual.komarov-motion{height:clamp(170px,53vw,250px);min-height:0}
+  #cases .komarov-result{right:3%;width:55%;padding-bottom:18px}
+  #cases .komarov-counter-window{font-size:clamp(44px,13vw,68px)}
+  #cases .komarov-counter-label{font-size:14px;letter-spacing:-.15px;margin-top:2px}
+  #cases .komarov-icons{gap:7px;margin-top:10px}
+  #cases .komarov-icon{width:34px;height:34px}
+  #cases .komarov-icon svg{width:21px;height:21px}
+}
+
+/* Belyarova: full-facade case cover, kept at its original 16:9 ratio. */
+#cases .portfolio-card .portfolio-visual.belyarova-motion {
+  position:relative;display:block;padding:0;gap:0;min-height:0;height:auto;
+  aspect-ratio:16/9;overflow:hidden;background:#f9f6f0;isolation:isolate;
+}
+#cases .belyarova-motion .belyarova-poster,
+#cases .belyarova-motion .belyarova-video {
+  position:absolute;inset:0;width:100%;height:100%;max-width:none;
+  object-fit:contain;object-position:center;pointer-events:none;
+}
+#cases .belyarova-motion .belyarova-video {opacity:0}
+#cases .belyarova-motion.has-video .belyarova-video {opacity:1}
+@media(prefers-reduced-motion:reduce){
+  #cases .belyarova-motion .belyarova-video {display:none!important}
+}
+
+/* Kalinka: authentic Telegram channel and two proof cards. */
+#cases .portfolio-card .portfolio-visual.kalinka-motion{
+  position:relative;display:grid;grid-template-columns:34% 66%;align-items:stretch;
+  gap:0;padding:0;min-height:0;height:auto;aspect-ratio:16/9;
+  background:#efeeea;isolation:isolate;overflow:hidden;container-type:inline-size;
+}
+#cases .kalinka-channel{
+  min-width:0;min-height:0;height:100%;padding:2.8cqw 0 2.8cqw 2.2cqw;
+  display:flex;align-items:center;justify-content:center;box-sizing:border-box;
+}
+#cases .kalinka-channel img{
+  height:100%;width:auto;max-width:100%;object-fit:contain;display:block;
+  border-radius:2.3cqw;border:0.65cqw solid #fff;
+  box-shadow:0 1.2cqw 2.8cqw rgba(27,30,34,.15);box-sizing:border-box;
+}
+#cases .kalinka-results{
+  min-width:0;min-height:0;display:grid;grid-template-rows:40% 60%;
+  padding:3.5cqw 4cqw 3.2cqw 0.7cqw;box-sizing:border-box;
+}
+#cases .kalinka-result{
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  text-align:center;min-height:0;gap:0.75cqw;color:#16256b;
+}
+#cases .kalinka-counter{
+  font-family:inherit;font-weight:800;font-size:clamp(32px,10.8cqw,76px);
+  letter-spacing:-.06em;line-height:.98;font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+#cases .kalinka-counter-label{
+  color:#26272a;font-size:clamp(12px,3cqw,21px);line-height:1.15;font-weight:650;
+  letter-spacing:-.025em;white-space:nowrap;
+}
+#cases .kalinka-evidence{
+  display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2.4cqw;
+  min-height:0;min-width:0;padding:1.4cqw 1cqw 0;box-sizing:border-box;
+}
+#cases .kalinka-evidence-card{
+  min-width:0;min-height:0;height:100%;max-height:100%;background:#fff;overflow:hidden;
+  border-radius:1.55cqw;border:0.7cqw solid #fff;box-sizing:border-box;
+  box-shadow:0 .9cqw 2.6cqw rgba(31,35,42,.14);
+}
+#cases .kalinka-evidence-card img{display:block;width:100%;height:100%;object-fit:contain;}
+#cases .kalinka-ad{transform:rotate(-2.2deg)}
+#cases .kalinka-stats{transform:rotate(2.2deg)}
+@media(max-width:768px){
+  #cases .kalinka-results{padding-right:3.2cqw;padding-bottom:3.4cqw;}
+  #cases .kalinka-channel img{border-width:.6cqw}
+}
+
+/* Kalinka premium: architectural night palette, framed phone and floating proof cards. */
+#cases .portfolio-card .portfolio-visual.kalinka-motion{
+ background:radial-gradient(ellipse at 32% 1%,#213675 0%,#101e49 38%,#080f28 83%);
+}
+#cases .kalinka-architecture{
+ position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.34;
+ mask-image:linear-gradient(to bottom,transparent 1%,#000 46%,#000 100%);
+}
+#cases .kalinka-channel,#cases .kalinka-results{position:relative;z-index:1}
+#cases .kalinka-channel{padding:2.5cqw 0 2.5cqw 2cqw;}
+#cases .kalinka-channel img{
+ border-radius:2.8cqw;border:.85cqw solid #141720;
+ outline:.18cqw solid #75839b;
+ box-shadow:0 .4cqw 0 .1cqw #111720,0 1.4cqw 3.2cqw #020612b3,0 0 3cqw #4b65a12b;
+}
+#cases .kalinka-results{grid-template-rows:45% 55%;padding:2.8cqw 4.0cqw 3.0cqw .1cqw;}
+#cases .kalinka-result{color:#fff;gap:.45cqw;justify-content:center;text-shadow:0 2px 12px #060e2c70;}
+#cases .kalinka-counter{font-size:clamp(34px,11.1cqw,76px);font-weight:770;letter-spacing:-.06em;line-height:1;}
+#cases .kalinka-counter-label{color:#f3f5ff;font-size:clamp(11px,2.7cqw,19px);font-weight:600;line-height:1.15;}
+#cases .kalinka-period{color:#d8c39b;font-weight:600;font-size:clamp(10px,2.1cqw,15px);line-height:1.2;letter-spacing:.01em;}
+#cases .kalinka-evidence{display:block;position:relative;min-width:0;min-height:0;padding:0;}
+#cases .kalinka-evidence-card{
+ position:absolute;max-height:none;min-height:0;min-width:0;border:.55cqw solid #f8f8f7;
+ background:#fff;border-radius:1.4cqw;overflow:hidden;
+ box-shadow:0 1cqw 2.7cqw #0206119c,0 0 .15cqw #a6b0c9;
+}
+#cases .kalinka-ad{left:6.5%;bottom:0;width:48.5%;height:96%;z-index:2;transform:rotate(-3deg);}
+#cases .kalinka-stats{right:1.5%;bottom:3.5%;width:52%;height:91%;z-index:1;transform:rotate(3deg);}
+@media(prefers-reduced-motion:no-preference){
+ #cases .kalinka-motion.is-playing .kalinka-ad{animation:kalinka-premium-ad 6.5s cubic-bezier(.15,.82,.22,1) infinite both}
+ #cases .kalinka-motion.is-playing .kalinka-stats{animation:kalinka-premium-stats 6.5s cubic-bezier(.15,.82,.22,1) infinite both}
+}
+@keyframes kalinka-premium-ad{
+ 0%{opacity:.42;transform:translateY(1.7cqw) rotate(-5deg)}
+ 17%,45%{opacity:1;transform:translateY(0) rotate(-3deg)}
+ 70%{opacity:1;transform:translateY(-.45cqw) rotate(-2.2deg)}
+ 95%,100%{opacity:1;transform:translateY(0) rotate(-3deg)}
+}
+@keyframes kalinka-premium-stats{
+ 0%,4%{opacity:.35;transform:translate(1.5cqw,1.3cqw) rotate(5deg)}
+ 21%,45%{opacity:1;transform:translate(0,0) rotate(3deg)}
+ 70%{opacity:1;transform:translate(0,-.55cqw) rotate(3.8deg)}
+ 95%,100%{opacity:1;transform:translate(0,0) rotate(3deg)}
+}
+@media(max-width:768px){
+ #cases .kalinka-channel img{border-width:.85cqw}
+ #cases .kalinka-results{padding:2.7cqw 3.5cqw 3.3cqw .1cqw;}
+}
+
+/* Kalinka: light limestone editorial version, matching the rest of the portfolio. */
+#cases .portfolio-card .portfolio-visual.kalinka-motion{
+ background:radial-gradient(ellipse at 34% 0%,#fbfaf7 0%,#f4f1eb 52%,#eae5dc 100%);
+}
+#cases .kalinka-architecture{
+ opacity:.40;mask-image:linear-gradient(to bottom,transparent 4%,rgba(0,0,0,.4) 33%,#000 82%);
+}
+#cases .kalinka-channel img{
+ border:.75cqw solid #26282e;outline:.13cqw solid #a7a5a0;
+ box-shadow:0 .25cqw 0 .1cqw #d0cfc8,0 1.65cqw 2.8cqw rgba(54,44,32,.20);
+}
+#cases .kalinka-results{grid-template-rows:42% 58%;padding:2.9cqw 4cqw 3.2cqw .1cqw}
+#cases .kalinka-result{color:#172665;gap:.8cqw;text-shadow:none}
+#cases .kalinka-counter{font-weight:780;font-size:clamp(34px,11.1cqw,76px)}
+#cases .kalinka-counter-label{color:#252525;font-weight:650;font-size:clamp(12px,2.9cqw,20px)}
+#cases .kalinka-evidence-card{box-shadow:0 1.1cqw 2.8cqw rgba(64,53,38,.16),0 0 .2cqw #d7d0c5;}
+@media(max-width:768px){
+ #cases .kalinka-results{padding:2.7cqw 3.5cqw 3.3cqw .1cqw;}
+}
+
+/* Embed the site's actual Manrope family in the animated Kalinka cover, including offline previews. */
+@font-face{font-family:"Manrope Cover";src:url("manrope-cover-regular.woff") format("woff");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Manrope Cover";src:url("manrope-cover-bold.woff") format("woff");font-style:normal;font-weight:700;font-display:swap}
+#cases .kalinka-counter{
+ font-family:"Manrope Cover","Manrope",sans-serif;font-weight:700;
+ font-size:clamp(35px,11.5cqw,79px);letter-spacing:-.052em;line-height:1.04;
+ -webkit-text-stroke:.007em currentColor;font-variant-numeric:tabular-nums;
+}
+#cases .kalinka-counter-label{
+ font-family:"Manrope Cover","Manrope",sans-serif;font-weight:400;
+ font-size:clamp(12.5px,3.15cqw,22px);letter-spacing:-.035em;line-height:1.2;color:#1a1a1a;
+}
+
+/* Native dimensions of evidence screenshots, no extra white gutters or frames. */
+#cases .kalinka-evidence-card{
+ width:auto;min-width:0;background:transparent;border:0;padding:0;
+ border-radius:1.15cqw;box-shadow:0 .9cqw 2.4cqw rgba(64,53,38,.16);
+}
+#cases .kalinka-evidence-card img{
+ display:block;width:100%;height:100%;object-fit:contain;max-width:none;border-radius:inherit;
+}
+#cases .kalinka-ad{left:10%;right:auto;bottom:0;height:100%;aspect-ratio:693/850}
+#cases .kalinka-stats{right:8%;left:auto;bottom:2.5%;height:96%;aspect-ratio:609/622}
+
+/* LSR: modest independent pulse, preserving the original rotation and placement. */
+@media(prefers-reduced-motion:no-preference){
+ #cases .portfolio-feature .portfolio-stack .portfolio-art img{animation:lsr-subtle-pulse 4.8s ease-in-out infinite both;transform-origin:center}
+ #cases .portfolio-feature .portfolio-stack .portfolio-art img:last-child{animation-delay:.7s}
+}
+@keyframes lsr-subtle-pulse{0%,100%{scale:1}50%{scale:1.027}}
