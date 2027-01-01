@@ -517,7 +517,7 @@
 
 /* LSR: modest independent pulse, preserving the original rotation and placement. */
 @media(prefers-reduced-motion:no-preference){
- #cases .portfolio-feature .portfolio-stack .portfolio-art img{animation:lsr-subtle-pulse 4.8s ease-in-out infinite both;transform-origin:center}
+ #cases .portfolio-feature .portfolio-stack .portfolio-art img{animation:lsr-subtle-pulse 4s ease-in-out infinite both;transform-origin:center}
  #cases .portfolio-feature .portfolio-stack .portfolio-art img:last-child{animation-delay:.7s}
 }
 @keyframes lsr-subtle-pulse{0%,100%{scale:1}50%{scale:1.027}}
@@ -550,7 +550,7 @@
   #cases .portfolio-feature .portfolio-stack .portfolio-art{height:212px}
   #cases .portfolio-feature .portfolio-stack .portfolio-art img{height:194px}
 }
-@keyframes lsr-subtle-pulse{0%,100%{scale:1}50%{scale:1.016}}
+@keyframes lsr-subtle-pulse{0%,100%{scale:1}50%{scale:1.045}}
 #cases .kalinka-results{
   grid-template-rows:35% 65%;padding:2.2cqw 2.8cqw 2.5cqw .1cqw;
 }
