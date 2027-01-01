@@ -734,3 +734,42 @@
 /* Round personal-brand avatar using the supplied portrait. */
 #services .brand-board .profile-avatar{width:38px;height:38px}
 #services .brand-board .profile-avatar img{display:block;width:100%;height:100%;object-fit:cover;object-position:46% 22%;transform:scale(1.7);transform-origin:46% 29%}
+
+/* Brighter, coordinated illustrations for the three preparatory services. */
+#services .visual.brand-visual{background:#f5e5ad}
+#services .visual.web-visual{background:#cbdfe9}
+#services .visual.quiz-visual{background:#d4e7d9}
+#services .brand-board{box-shadow:0 12px 26px #745c312f}
+#services .brand-board .board-grid div{--svc-tile:#e5edf5;background:var(--svc-tile);color:#29333b}
+#services .brand-board .board-grid div:nth-child(2){--svc-tile:#f5e8c9}
+#services .brand-board .board-grid div:nth-child(3){--svc-tile:#e6eadf}
+#services .brand-board .board-grid div:nth-child(4){--svc-tile:#e1e9f1}
+#services .brand-visual .swatches i:first-child{background:#243845}
+#services .brand-visual .swatches i:nth-child(2){background:#6f99b1}
+#services .brand-visual .swatches i:nth-child(3){background:#ebc944}
+#services .brand-visual .swatches i:nth-child(4){background:#739985}
+#services .web-visual .svc-desktop-site,#services .web-visual .svc-site-phone{background:#fffcf4}
+#services .web-visual .svc-site-nav,#services .web-visual .svc-mobile-nav{background:#304758;color:#fff}
+#services .web-visual .svc-site-nav b,#services .web-visual .svc-site-nav span,#services .web-visual .svc-mobile-nav b,#services .web-visual .svc-mobile-nav span{color:#fff}
+#services .web-visual .svc-site-copy b,#services .web-visual .svc-mobile-content b{color:#243845}
+#services .web-visual .svc-gold,#services .web-visual .svc-mobile-content i{background:#edcc3e;color:#25251e}
+#services .web-visual .svc-screen-next{background:#e2edf2;color:#304758}
+#services .quiz-visual .quiz-back{background:#eef7ef;box-shadow:0 9px 24px #42624b30}
+#services .quiz-visual .quiz-front{border-color:#eef6ee;box-shadow:0 12px 28px #42624b33}
+#services .quiz-visual .progress i{background:#e4c538}
+#services .quiz-visual .quiz-opt.selected{background:#faedac;border-color:#deb937}
+#services .quiz-visual .quiz-opt.selected i{background:#deb937;border-color:#deb937}
+#services .quiz-visual .mini-btn.dark{background:#36584a;color:#fff}
+#services .quiz-visual .svc-quiz-result .svc-quiz-field{background:#f0f7f1;border-color:#cddfd0}
+@media(prefers-reduced-motion:no-preference){
+ #services .svc-motion-on.brand-visual .board-grid div{animation-name:svc-board-accent}
+}
+@keyframes svc-board-accent{0%,9%,34%,100%{background:var(--svc-tile)}15%,27%{background:#efcf4c}}
+/* Keep the landing example's presentation button fully visible before scrolling. */
+#services .svc-scroll-desktop{height:172px}
+@media(max-width:480px){#services .svc-scroll-desktop{height:162px}}
+@media(max-width:480px){
+ #services .web-visual .svc-scroll-desktop{height:166px}
+ #services .web-visual .svc-site-copy{padding:6px 7px;gap:3px}
+ #services .web-visual .svc-site-copy b{font-size:12px}
+}
