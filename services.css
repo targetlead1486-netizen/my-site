@@ -418,3 +418,39 @@
   #services .svc-site-phone{width:84px}
 }
 @media(max-width:360px){#services .visual.svc-layout{height:290px}}
+
+/* VK advertisement and a real lead notification screenshot. */
+#services .vk-composition{grid-template-columns:1.04fr 1.06fr;gap:14px;max-width:565px}
+#services .svc-estate-logo{width:28px;height:28px;display:grid;place-items:center;flex:none;border-radius:6px;background:#416654}
+#services .svc-estate-logo svg{width:23px;height:23px}
+#services .vk-composition .svc-ad-head b{font-size:11px;letter-spacing:-.1px}
+#services .vk-composition .svc-ad>.svc-photo{height:110px;object-position:center 55%}
+#services .vk-composition .svc-ad-text b{font-size:13px;font-weight:800;line-height:1.2}
+#services .svc-vk-leads{padding:9px;background:#fff;align-self:center}
+#services .svc-leads-head{display:flex;align-items:center;gap:7px;padding:3px 4px 9px;min-width:0;line-height:1.2}
+#services .svc-leads-head b{font-size:11px;line-height:1.15;letter-spacing:-.1px}
+#services .svc-leads-dot{display:block;width:7px;height:7px;border-radius:50%;background:#48a978;flex:none}
+#services .svc-leads-image{width:100%;height:auto;display:block;border-radius:6px;border:1px solid #eeeff0}
+@media(min-width:1100px){
+  #services .vk-composition .svc-ad>.svc-photo{height:116px}
+  #services .vk-composition{gap:18px}
+}
+@media(max-width:480px){
+  #services .visual.vk-visual.svc-layout{height:auto;min-height:0;grid-template-rows:auto auto;padding-bottom:15px;gap:12px}
+  #services .vk-composition{grid-template-columns:minmax(0,1fr);height:auto;gap:12px;max-width:300px;align-items:stretch}
+  #services .vk-composition .svc-ad{padding:10px}
+  #services .vk-composition .svc-ad-head b{font-size:11px}
+  #services .vk-composition .svc-ad-head small{font-size:8px}
+  #services .vk-composition .svc-ad>.svc-photo{height:119px}
+  #services .vk-composition .svc-ad-text b{font-size:13px}
+  #services .vk-composition .svc-ad-text small{font-size:10px}
+  #services .vk-composition .svc-button{font-size:9px;padding:7px}
+  #services .svc-vk-leads{padding:8px}
+  #services .svc-leads-head b{font-size:12px}
+}
+@media(min-width:951px) and (max-width:1099px){
+  #services .vk-composition .svc-ad{padding:7px}
+  #services .vk-composition .svc-ad>.svc-photo{height:92px}
+  #services .vk-composition .svc-ad-text b{font-size:12px}
+  #services .vk-composition .svc-ad-text small{font-size:9px}
+}
