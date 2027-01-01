@@ -960,37 +960,61 @@
  #services .svc-primary-cta{font-size:16px}
 }
 
-/* VK service: white two-column cover, platform identity on the left, single ad on the right. */
-#services .svc-vk-card .visual.svc-vk-hero{
- background:#fff;height:340px;grid-template-rows:minmax(0,1fr);
- padding:20px 19px;margin:0 10px;overflow:hidden;align-items:center;
+
+/* A single real ad or interaction per paid traffic service. All titles remain above. */
+#services .svc-lite-service .visual.svc-lite-visual{
+ display:flex;align-items:center;justify-content:center;position:relative;
+ height:226px;padding:20px;margin:0 10px;border-radius:12px;overflow:hidden;
 }
-#services .svc-vk-card .svc-vk-hero .vk-composition{
- width:100%;max-width:none;height:100%;display:grid;
- grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);
- grid-template-rows:auto;gap:14px;align-items:center;
+#services .svc-lite-service .vk-visual{background:#edf1f5}
+#services .svc-lite-service .direct-visual{background:#f4f0e9}
+#services .svc-lite-service .av-visual{background:#edf0ea}
+#services .svc-lite-service .tg-visual{background:#edf2f4}
+#services .svc-lite-card{
+ background:#fff;border-radius:10px;width:min(100%,465px);
+ padding:9px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);
+ align-items:center;gap:14px;min-width:0;box-shadow:0 5px 16px #30303010;overflow:visible;
 }
-#services .svc-vk-identity{min-width:0;display:grid;align-content:center;justify-items:start;gap:15px;text-align:left;padding-left:4px}
-#services .svc-vk-identity .svc-heading-logos .vk-logo{width:53px;height:53px;border-radius:12px;background:#2c80fb}
-#services .svc-vk-identity .svc-heading-logos .vk-logo svg{width:41px;height:41px}
-#services .svc-vk-identity h4{font-family:ServiceManrope,Arial,sans-serif;font-size:clamp(18px,1.65vw,24px);font-weight:800;line-height:1.24;letter-spacing:-.6px;color:#1a1a1a;text-align:left}
-#services .svc-vk-hero .vk-composition .svc-ad{display:block;width:100%;max-width:290px;justify-self:end;padding:10px;border:1px solid #e8e8e6;border-radius:11px;box-shadow:0 5px 16px #22222210;background:#fff}
-#services .svc-vk-hero .vk-composition .svc-ad>.svc-photo{height:clamp(90px,9vw,135px);width:100%;object-fit:cover}
-#services .svc-vk-hero .vk-composition .svc-ad-text{padding-top:8px;display:grid;gap:4px}
-#services .svc-vk-hero .vk-composition .svc-ad-text b{font-size:13px}
-#services .svc-vk-hero .vk-composition .svc-ad-text small{font-size:10px}
-@media(min-width:951px) and (max-width:1220px){#services .svc-vk-card .visual.svc-vk-hero{height:366px;padding:15px 10px}#services .svc-vk-card .svc-vk-hero .vk-composition{gap:10px}#services .svc-vk-identity h4{font-size:18px}}
-@media(min-width:481px) and (max-width:950px){#services .svc-vk-card .visual.svc-vk-hero{height:344px}#services .svc-vk-identity h4{font-size:20px}}
-@media(max-width:480px){
- #services .svc-vk-card .visual.svc-vk-hero{height:auto;min-height:0;padding:16px 12px 12px;grid-template-rows:auto}
- #services .svc-vk-card .svc-vk-hero .vk-composition{height:auto;grid-template-columns:1fr;grid-template-rows:auto auto;gap:15px;justify-items:start}
- #services .svc-vk-identity{padding-left:0;gap:9px}
- #services .svc-vk-identity .svc-heading-logos .vk-logo{width:42px;height:42px;border-radius:10px}
- #services .svc-vk-identity .svc-heading-logos .vk-logo svg{width:33px;height:33px}
- #services .svc-vk-identity h4{font-size:22px;letter-spacing:-.55px}
- #services .svc-vk-hero .vk-composition .svc-ad{justify-self:end;width:100%;max-width:290px;padding:9px}
- #services .svc-vk-hero .vk-composition .svc-ad>.svc-photo{height:112px}
- #services .svc-vk-hero .vk-composition .svc-ad-text b{font-size:12px}
- #services .svc-vk-hero .vk-composition .svc-ad-text small{font-size:9px}
- #services .svc-vk-hero .vk-composition .svc-button{font-size:9px}
+#services .svc-lite-card .svc-photo{display:block;width:100%;height:160px;object-fit:cover;border-radius:7px;min-width:0}
+#services .svc-lite-copy{display:grid;gap:10px;padding:4px 5px 4px 0;align-content:center;min-width:0}
+#services .svc-lite-copy b{font-size:16px;line-height:1.26;letter-spacing:-.3px;font-weight:800;color:#202020}
+#services .svc-lite-caption{color:#797b74;font-size:10px;font-weight:500;line-height:1.2}
+#services .svc-lite-card .svc-button{display:block;border-radius:6px;padding:8px 7px;text-align:center;font-size:10px;font-weight:750;line-height:1.22}
+#services .svc-lite-card.svc-lite-vk{height:auto;max-width:465px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;margin:0}
+#services .svc-lite-card.svc-lite-vk .svc-blue{background:#287beb;color:white}
+#services .svc-lite-card.svc-lite-avito .svc-photo{object-fit:contain;object-position:center;background:#f2f3ee}
+#services .svc-lite-avito-cta{background:#d6f1fc;color:#168bb8}
+#services .svc-lite-card.svc-lite-search{width:min(100%,465px);display:grid;grid-template-columns:1fr;gap:8px;padding:12px}
+#services .svc-lite-search .svc-query{min-height:35px;padding:8px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid #e6d24a;border-radius:7px;margin:0;font-size:13px;font-weight:750}
+#services .svc-lite-search .svc-query-text{font-size:13px}
+#services .svc-lite-search .svc-query svg{flex:none;color:#262626}
+#services .svc-lite-search-ad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:14px;padding:0;border:0;align-items:center}
+#services .svc-lite-search-ad .svc-photo{height:111px;object-fit:cover;object-position:top}
+#services .svc-lite-search-ad .svc-lite-copy b{color:#2859a6}
+#services .svc-lite-card.svc-lite-messenger .svc-photo{height:160px;object-fit:cover;object-position:top}
+#services .svc-lite-messenger-cta{color:#087aaf;background:#e7f2f7}
+@media(min-width:951px) and (max-width:1220px){#services .svc-lite-service .visual.svc-lite-visual{padding:14px;height:226px}#services .svc-lite-copy b{font-size:14px}#services .svc-lite-card .svc-photo{height:146px}}
+@media(max-width:768px){
+ #services .svc-lite-service .visual.svc-lite-visual{height:218px;padding:13px}
+ #services .svc-lite-card,#services .svc-lite-card.svc-lite-vk{gap:9px;padding:7px}
+ #services .svc-lite-card .svc-photo{height:145px}
+ #services .svc-lite-copy{gap:7px;padding:2px 2px 2px 0}
+ #services .svc-lite-copy b{font-size:14px;line-height:1.22;letter-spacing:-.2px}
+ #services .svc-lite-caption{font-size:9px}
+ #services .svc-lite-card .svc-button{font-size:9px;padding:7px 4px}
+ #services .svc-lite-search .svc-query-text{font-size:12px}
+ #services .svc-lite-card.svc-lite-search{padding:10px;gap:9px}
+ #services .svc-lite-search-ad{gap:9px}
+ #services .svc-lite-search-ad .svc-photo{height:105px}
+ #services .svc-lite-card.svc-lite-messenger .svc-photo{height:145px}
 }
+@media(max-width:360px){#services .svc-lite-service .visual.svc-lite-visual{height:206px;padding:10px}#services .svc-lite-copy b{font-size:13px}#services .svc-lite-card .svc-photo,#services .svc-lite-card.svc-lite-messenger .svc-photo{height:133px}}
+
+#services .svc-lite-card.svc-lite-avito{max-width:390px;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
+#services .svc-lite-card.svc-lite-avito .svc-photo{width:auto;max-width:100%;height:160px;object-fit:contain;aspect-ratio:199/251;justify-self:center;background:transparent}
+#services .svc-lite-card.svc-lite-messenger .svc-photo{height:auto;aspect-ratio:456/253;object-fit:cover;object-position:top}
+@media(max-width:768px){#services .svc-lite-card.svc-lite-avito .svc-photo{height:145px}}
+@media(max-width:360px){#services .svc-lite-card.svc-lite-avito .svc-photo{height:133px}}
+#services .svc-lite-search-ad .svc-photo{height:auto;aspect-ratio:383/242;object-fit:cover;object-position:top}
+@media(max-width:768px){#services .svc-lite-service .visual.svc-lite-visual{height:190px}}
+@media(max-width:360px){#services .svc-lite-service .visual.svc-lite-visual{height:182px}}
