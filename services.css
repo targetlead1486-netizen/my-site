@@ -691,3 +691,8 @@
 #services .direct-composition .svc-landing-thumb>div{padding:5px 3px}
 #services .direct-composition .svc-aside{gap:7px}
 @media(max-width:360px){#services .svc-direct-landing .svc-direct-house{max-height:112px}}
+
+/* Original Direct ad screenshot, preserve the complete image and lettering. */
+#services .direct-composition .svc-aside{width:min(100%,180px);justify-self:center}
+#services .svc-direct-ad-reference{padding:3px}
+#services .svc-direct-ad-reference .svc-direct-ad-image{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;border-radius:4px}
