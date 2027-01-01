@@ -625,3 +625,69 @@
 @keyframes svc-quiz-question{0%,31%,94%,100%{opacity:1}39%,83%{opacity:0}}
 @keyframes svc-quiz-result{0%,31%,94%,100%{opacity:0}39%,83%{opacity:1}}
 @media(prefers-reduced-motion:no-preference){#services .svc-motion-on .svc-funnel-node{animation-fill-mode:both}}
+
+/* Natural action preview, complete architecture photographs, and fourth-step teaser. */
+#services .svc-vk-click{position:relative;overflow:visible}
+#services .svc-click-pointer{position:absolute;z-index:5;left:71%;top:30%;width:21px;height:26px;opacity:0;pointer-events:none;filter:drop-shadow(0 1px 2px #0005);transform-origin:3px 2px}
+#services .svc-click-ripple{position:absolute;z-index:4;left:calc(71% + 3px);top:calc(30% + 2px);width:12px;height:12px;border:2px solid #fff;border-radius:50%;opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.3)}
+#services .svc-direct-landing .svc-direct-house{width:100%;height:auto;max-height:147px;object-fit:contain;object-position:center;background:#f2f1ec}
+#services .av-composition{grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);max-width:430px;gap:18px}
+#services .svc-av-banner{width:min(100%,150px);justify-self:center;padding:6px;border-radius:10px}
+#services .svc-av-banner .svc-av-photo{height:auto;max-height:142px;object-fit:contain;object-position:center;background:#f3f5f4}
+#services .svc-av-banner .svc-ad-head small{font-size:7px}
+#services .svc-av-banner .svc-ad-text{padding-top:6px;gap:3px}
+#services .svc-av-banner .svc-ad-text b{font-size:11px;line-height:1.16}
+#services .svc-av-banner .svc-ad-text small{font-size:9px;line-height:1.15}
+#services .svc-av-banner .svc-av-button{justify-self:start;padding:6px 9px;background:#d6f1fc;color:#168bb8;font-weight:700;font-size:9px;margin-top:3px}
+#services .svc-av-landing .svc-av-photo{height:94px;object-fit:contain;background:#f2f5f4;object-position:center}
+#services .svc-more-steps,#services .grid:has(.svc-more-steps[open]) .svc-more-steps{margin-top:12px;padding-top:0}
+#services .svc-more-steps summary{border-top:0;padding:0;min-height:32px;align-items:flex-start;color:#95958c;line-height:1.55;font-size:14px;font-weight:700}
+#services .svc-more-steps summary .svc-more-label{display:flex;align-items:flex-start;gap:9px;min-width:0;flex:1}
+#services .svc-more-steps summary .svc-preview-check{line-height:1.65;color:#b1ac91;font-size:13px;font-weight:800;flex:none}
+#services .svc-preview-text{min-width:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#services .svc-more-steps summary svg{margin-top:4px;color:#92928a}
+#services .svc-more-steps summary:hover{color:#5d5e54}
+#services .svc-more-steps summary:hover span{text-decoration:none}
+#services .svc-more-steps summary:hover .svc-preview-text{text-decoration:underline;text-underline-offset:3px}
+#services .svc-more-steps[open] .svc-more-label{display:none}
+#services .svc-more-steps[open] summary{font-size:13px;color:#52544b;border-top:1px solid #eeece6;align-items:center;padding-top:5px}
+#services .svc-more-steps[open] summary svg{margin-top:0}
+#services .svc-reader-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+#services .grid:not(.secondary-grid) .svc-card-actions{margin-top:auto;padding-top:13px}
+@media(min-width:951px) and (max-width:1099px){
+ #services .svc-direct-landing .svc-direct-house{max-height:133px}
+}
+@media(max-width:480px){
+ #services .svc-direct-landing .svc-direct-house{max-height:126px}
+ #services .av-composition{gap:10px;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+ #services .svc-av-banner{width:min(100%,139px)}
+ #services .svc-av-banner .svc-av-photo{max-height:124px}
+ #services .svc-av-banner .svc-ad-text b{font-size:10px}
+ #services .svc-av-banner .svc-ad-text small{font-size:8px}
+ #services .svc-av-landing .svc-av-photo{height:78px}
+}
+@media(max-width:360px){#services .svc-av-banner .svc-av-photo{max-height:118px}#services .svc-direct-landing .svc-direct-house{max-height:112px}}
+@media(prefers-reduced-motion:no-preference){
+ #services .svc-motion-on .svc-click-pointer{animation:svc-pointer-click 9s ease infinite}
+ #services .svc-motion-on .svc-click-ripple{animation:svc-pointer-ripple 9s ease infinite}
+ @media(hover:hover){#services .svc-motion-on:hover :is(.svc-click-pointer,.svc-click-ripple){animation-play-state:paused}}
+}
+@keyframes svc-pointer-click{
+ 0%,3%{opacity:0;transform:translate(24px, -38px) scale(1)}
+ 7%{opacity:1;transform:translate(20px,-34px)}
+ 14%{opacity:1;transform:translate(0,0)}
+ 18%{opacity:1;transform:scale(.88)}
+ 22%,25%{opacity:1;transform:scale(1)}
+ 34%,100%{opacity:0;transform:translate(16px,-12px)}
+}
+@keyframes svc-pointer-ripple{
+ 0%,17%{opacity:0;transform:translate(-50%,-50%) scale(.3)}
+ 18%{opacity:.9;transform:translate(-50%,-50%) scale(.4)}
+ 28%,100%{opacity:0;transform:translate(-50%,-50%) scale(2.2)}
+}
+/* Fit the larger complete Direct photo and confirmation inside the existing panel. */
+#services .svc-direct-landing .svc-direct-house{max-height:126px}
+#services .direct-composition .svc-status{padding:7px 9px;min-height:0}
+#services .direct-composition .svc-landing-thumb>div{padding:5px 3px}
+#services .direct-composition .svc-aside{gap:7px}
+@media(max-width:360px){#services .svc-direct-landing .svc-direct-house{max-height:112px}}
