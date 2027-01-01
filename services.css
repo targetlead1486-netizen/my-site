@@ -696,3 +696,33 @@
 #services .direct-composition .svc-aside{width:min(100%,180px);justify-self:center}
 #services .svc-direct-ad-reference{padding:3px}
 #services .svc-direct-ad-reference .svc-direct-ad-image{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;border-radius:4px}
+
+/* Messaging ad examples as two overlapping playing cards. */
+#services .tg-composition{grid-template-columns:minmax(0,1.58fr) minmax(0,1fr);max-width:555px;gap:21px}
+#services .svc-tg-card-fan{position:relative;min-width:0;height:100%;width:100%;isolation:isolate}
+#services .svc-tg-ad-card{position:absolute;width:66%;max-width:198px;height:auto;object-fit:contain;top:50%;border:1px solid #fff;border-radius:10px;box-shadow:0 6px 21px #21344826;background:#fff;user-select:none;pointer-events:none}
+#services .svc-tg-ad-back{right:3%;z-index:1;transform:translateY(-53%) rotate(7deg)}
+#services .svc-tg-ad-front{left:3%;z-index:2;transform:translateY(-49%) rotate(-5deg)}
+#services .tg-composition .svc-funnel-node{font-size:12px;line-height:1.22;gap:7px;min-height:44px}
+#services .tg-composition .svc-funnel-node:nth-child(3){font-size:12px}
+@media(min-width:951px) and (max-width:1100px){
+ #services .tg-composition{gap:13px}
+ #services .tg-composition .svc-funnel-node{font-size:11px;padding:8px 7px;gap:5px}
+ #services .tg-composition .svc-funnel-node:nth-child(3){font-size:11px}
+}
+@media(max-width:480px){
+ #services .tg-visual.svc-layout{height:282px}
+ #services .tg-composition{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:9px}
+ #services .svc-tg-card-fan{max-width:265px;justify-self:center}
+ #services .svc-tg-ad-card{width:63%;max-width:161px;border-radius:8px}
+ #services .tg-composition .svc-funnel{grid-template-columns:minmax(0,1fr) auto minmax(0,1.22fr) auto minmax(0,1fr);gap:4px;align-items:center}
+ #services .tg-composition .svc-funnel-node{font-size:9px;min-height:54px;padding:6px;gap:3px;flex-direction:column;justify-content:center;text-align:center}
+ #services .tg-composition .svc-funnel-node:nth-child(3){font-size:9px}
+ #services .tg-composition .svc-funnel-node span{font-size:8px}
+ #services .tg-composition .svc-funnel-arrow{transform:rotate(-90deg);font-size:11px}
+}
+@media(max-width:360px){
+ #services .tg-visual.svc-layout{height:275px}
+ #services .svc-tg-ad-card{max-width:146px}
+ #services .tg-composition .svc-funnel-node,#services .tg-composition .svc-funnel-node:nth-child(3){font-size:8px;padding:5px 3px}
+}
