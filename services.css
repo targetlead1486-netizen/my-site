@@ -830,3 +830,9 @@
 /* Avoid covering a strategy tile on the narrower service cards. */
 @media(min-width:951px) and (max-width:1220px){#services .brand-visual .brand-board{top:14px}#services .svc-brandbook-gift{bottom:8px}}
 @media(max-width:480px){#services .brand-visual .brand-board{top:13px}#services .svc-brandbook-gift{bottom:8px}}
+
+/* Keep the three preparatory service illustrations aligned with longer approved titles. */
+@media(min-width:1221px){#services .secondary .svc-card-heading{min-height:119px}}
+@media(min-width:951px) and (max-width:1220px){#services .secondary .svc-card-heading{min-height:140px}}
+@media(min-width:769px) and (max-width:950px){#services .secondary .svc-card-heading{min-height:113px}}
+#services .svc-heading-line .svc-platform-pair{white-space:nowrap}
