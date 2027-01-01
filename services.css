@@ -946,3 +946,16 @@
  #services .svc-leads-reveal{height:auto;min-height:0}
 }
 @media(max-width:360px){#services .vk-composition .svc-ad>.svc-photo{height:85px}#services .vk-composition .svc-ad-text b{font-size:11px}#services .vk-composition .svc-ad-text small{font-size:8px}}
+
+/* Match the homepage portfolio case-name typography on both disclosures. */
+#services .svc-benefits summary,#services .svc-process summary{
+ font-family:Manrope,ServiceManrope,Arial,sans-serif;
+ font-size:clamp(20px,2.1vw,28px);font-weight:800;
+ letter-spacing:-.7px;line-height:1.22;
+ min-height:58px;padding:12px;gap:12px;color:#1a1a1a;
+}
+#services .svc-benefits summary span,#services .svc-process summary span{min-width:0}
+#services .svc-benefits summary svg,#services .svc-process summary svg{flex:none}
+@media(max-width:768px){
+ #services .svc-benefits summary,#services .svc-process summary{font-size:22px;line-height:1.22;min-height:54px;padding:10px 12px}
+}
