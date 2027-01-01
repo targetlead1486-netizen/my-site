@@ -1018,3 +1018,24 @@
 #services .svc-lite-search-ad .svc-photo{height:auto;aspect-ratio:383/242;object-fit:cover;object-position:top}
 @media(max-width:768px){#services .svc-lite-service .visual.svc-lite-visual{height:190px}}
 @media(max-width:360px){#services .svc-lite-service .visual.svc-lite-visual{height:182px}}
+
+
+/* Compact paid traffic cards */
+#services .svc-no-img-vk{background:#edf1f5}
+#services .svc-no-img-direct{background:#f4f0e9}
+#services .svc-no-img-avito{background:#edf0ea}
+#services .svc-no-img-messengers{background:#edf2f4}
+#services .svc-no-img{border-color:transparent}
+#services .svc-no-img .svc-card-heading{min-height:0;padding:24px 24px 17px}
+#services .svc-no-img .card-content{padding-top:0}
+#services .svc-no-img .svc-process{border-top:1px solid #22222218;margin-top:auto}
+#services .svc-no-img .svc-process summary{color:#282824;padding:0 2px}
+#services .svc-no-img .svc-process-list{padding:0 2px}
+#services .svc-no-img .svc-process-list li{border-color:#22222213}
+#services .svc-no-img .svc-service-cost{border-color:#22222218;margin-left:2px;margin-right:2px}
+#services .svc-no-img .svc-card-actions{padding-top:12px}
+#services .secondary.svc-no-img .svc-card-heading{padding:23px 19px 16px}
+#services .secondary.svc-no-img .card-content{padding-top:0}
+@media(min-width:769px){#services .svc-no-img .svc-card-heading{min-height:99px}#services .secondary.svc-no-img .svc-card-heading{min-height:132px}}
+@media(max-width:768px){#services .svc-no-img .svc-card-heading,#services .secondary.svc-no-img .svc-card-heading{padding:19px 19px 15px;min-height:0}}
+
