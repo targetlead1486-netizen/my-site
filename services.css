@@ -947,15 +947,15 @@
 }
 @media(max-width:360px){#services .vk-composition .svc-ad>.svc-photo{height:85px}#services .vk-composition .svc-ad-text b{font-size:11px}#services .vk-composition .svc-ad-text small{font-size:8px}}
 
-/* Match the homepage portfolio case-name typography on both disclosures. */
+/* Slightly stronger disclosure labels and CTA, retaining card hierarchy. */
 #services .svc-benefits summary,#services .svc-process summary{
- font-family:Manrope,ServiceManrope,Arial,sans-serif;
- font-size:clamp(20px,2.1vw,28px);font-weight:800;
- letter-spacing:-.7px;line-height:1.22;
- min-height:58px;padding:12px;gap:12px;color:#1a1a1a;
+ font-size:16px;line-height:1.35;letter-spacing:-.15px;
+ min-height:46px;color:#26251e;
 }
-#services .svc-benefits summary span,#services .svc-process summary span{min-width:0}
-#services .svc-benefits summary svg,#services .svc-process summary svg{flex:none}
+#services .svc-benefits summary{font-weight:800}
+#services .svc-process summary{font-weight:700}
+#services .svc-primary-cta{font-size:17px}
 @media(max-width:768px){
- #services .svc-benefits summary,#services .svc-process summary{font-size:22px;line-height:1.22;min-height:54px;padding:10px 12px}
+ #services .svc-benefits summary,#services .svc-process summary{font-size:16px;min-height:44px}
+ #services .svc-primary-cta{font-size:16px}
 }
