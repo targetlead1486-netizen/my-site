@@ -730,3 +730,7 @@
 /* Original Avito audience selector screenshot: high resolution, uncropped. */
 #services .svc-av-landing.svc-av-audience{padding:3px}
 #services .svc-av-landing .svc-av-audience-shot{display:block;width:100%;height:auto;object-fit:contain;object-position:center;border-radius:6px}
+
+/* Round personal-brand avatar using the supplied portrait. */
+#services .brand-board .profile-avatar{width:38px;height:38px}
+#services .brand-board .profile-avatar img{display:block;width:100%;height:100%;object-fit:cover;object-position:46% 22%;transform:scale(1.7);transform-origin:46% 29%}
