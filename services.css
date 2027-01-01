@@ -535,3 +535,11 @@
  #services .secondary .svc-card-actions{margin-top:auto;padding-top:22px}
  #services .grid:has(.svc-more-steps[open]) .svc-more-steps{margin-top:12px;padding-top:0}
 }
+
+/* Clean service titles and centered primary CTA without decoration. */
+#services .svc-card-heading{min-height:74px;gap:0}
+#services .secondary .svc-card-heading{min-height:88px}
+#services .svc-primary-cta{padding:12px 16px}
+@media(min-width:951px) and (max-width:1220px){#services .grid:not(.secondary-grid) .svc-card-heading{min-height:100px}}
+@media(max-width:850px){#services .svc-card-heading{min-height:0}}
+@media(max-width:768px){#services .secondary .svc-card-heading{min-height:0}}
