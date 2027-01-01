@@ -454,3 +454,11 @@
   #services .vk-composition .svc-ad-text b{font-size:12px}
   #services .vk-composition .svc-ad-text small{font-size:9px}
 }
+
+/* Detailed service scope: maintain the hierarchy with bold lead-in phrases. */
+#services .svc-detailed-steps{gap:12px}
+#services .svc-detailed-steps li{font-size:14px;line-height:1.55;align-items:flex-start;gap:9px}
+#services .svc-detailed-steps li>span{line-height:1.65}
+#services .svc-step-copy{min-width:0}
+#services .svc-step-copy strong{font-weight:800;color:#242424}
+@media(min-width:951px) and (max-width:1220px){#services .grid:not(.secondary-grid) .card-content h4{min-height:2.4em}}
